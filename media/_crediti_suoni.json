@@ -1,0 +1,4170 @@
+{
+ "Uccelli/Airone cenerino - Ardea cinerea XC894331.m4a": {
+  "autore": "Mark Plummer",
+  "id": "XC894331",
+  "fonte": "https://xeno-canto.org/894331",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Airone cenerino - Ardea cinerea XC731805.m4a": {
+  "autore": "Marc Anderson",
+  "id": "XC731805",
+  "fonte": "https://xeno-canto.org/731805",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Airone guardabuoi - Bubulcus ibis XC1088074.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1088074",
+  "fonte": "https://xeno-canto.org/1088074",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Airone guardabuoi - Bubulcus ibis XC1088070.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1088070",
+  "fonte": "https://xeno-canto.org/1088070",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Albanella minore - Circus pygargus XC572982.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC572982",
+  "fonte": "https://xeno-canto.org/572982",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call, flight call",
+  "paese": "Poland"
+ },
+ "Uccelli/Albanella minore - Circus pygargus XC433723.m4a": {
+  "autore": "José Carlos Sires",
+  "id": "XC433723",
+  "fonte": "https://xeno-canto.org/433723",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Spain"
+ },
+ "Uccelli/Albanella reale - Circus cyaneus XC753263.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC753263",
+  "fonte": "https://xeno-canto.org/753263",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Albanella reale - Circus cyaneus XC730994.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC730994",
+  "fonte": "https://xeno-canto.org/730994",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Allocco - Strix aluco XC997627.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC997627",
+  "fonte": "https://xeno-canto.org/997627",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Allocco - Strix aluco XC1065686.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1065686",
+  "fonte": "https://xeno-canto.org/1065686",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Allodola - Alauda arvensis XC618777.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC618777",
+  "fonte": "https://xeno-canto.org/618777",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Allodola - Alauda arvensis XC1151849.m4a": {
+  "autore": "Manuel Grosselet",
+  "id": "XC1151849",
+  "fonte": "https://xeno-canto.org/1151849",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song, song in flight",
+  "paese": "France"
+ },
+ "Uccelli/Alzavola - Anas crecca XC510676.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510676",
+  "fonte": "https://xeno-canto.org/510676",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Alzavola - Anas crecca XC280945.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC280945",
+  "fonte": "https://xeno-canto.org/280945",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Belgium"
+ },
+ "Uccelli/Aquila reale - Aquila chrysaetos XC1045328.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1045328",
+  "fonte": "https://xeno-canto.org/1045328",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Aquila reale - Aquila chrysaetos XC605650.m4a": {
+  "autore": "Luc Souret",
+  "id": "XC605650",
+  "fonte": "https://xeno-canto.org/605650",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "France"
+ },
+ "Uccelli/Assiolo - Otus scops XC1100759.m4a": {
+  "autore": "Matteo Brilli",
+  "id": "XC1100759",
+  "fonte": "https://xeno-canto.org/1100759",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Assiolo - Otus scops XC470712.m4a": {
+  "autore": "Hans Matheve",
+  "id": "XC470712",
+  "fonte": "https://xeno-canto.org/470712",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Balestruccio - Delichon urbicum XC44634.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC44634",
+  "fonte": "https://xeno-canto.org/44634",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Balestruccio - Delichon urbicum XC44633.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC44633",
+  "fonte": "https://xeno-canto.org/44633",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Ballerina bianca - Motacilla alba XC799205.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC799205",
+  "fonte": "https://xeno-canto.org/799205",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Ballerina bianca - Motacilla alba XC1195076.m4a": {
+  "autore": "Walter Wallner",
+  "id": "XC1195076",
+  "fonte": "https://xeno-canto.org/1195076",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Greece"
+ },
+ "Uccelli/Beccaccia - Scolopax rusticola XC791367.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC791367",
+  "fonte": "https://xeno-canto.org/791367",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call, song",
+  "paese": "Poland"
+ },
+ "Uccelli/Beccaccia - Scolopax rusticola XC740199.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC740199",
+  "fonte": "https://xeno-canto.org/740199",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, song",
+  "paese": "Poland"
+ },
+ "Uccelli/Beccaccino - Gallinago gallinago XC696572.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC696572",
+  "fonte": "https://xeno-canto.org/696572",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Beccaccino - Gallinago gallinago XC729565.m4a": {
+  "autore": "Andrew Harrop",
+  "id": "XC729565",
+  "fonte": "https://xeno-canto.org/729565",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Beccafico - Sylvia borin XC942671.m4a": {
+  "autore": "Rostyslav Romanyshyn",
+  "id": "XC942671",
+  "fonte": "https://xeno-canto.org/942671",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Ukraine"
+ },
+ "Uccelli/Beccafico - Sylvia borin XC913074.m4a": {
+  "autore": "Jorge Leitão",
+  "id": "XC913074",
+  "fonte": "https://xeno-canto.org/913074",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Biancone - Circaetus gallicus XC676596.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC676596",
+  "fonte": "https://xeno-canto.org/676596",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Biancone - Circaetus gallicus XC366048.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366048",
+  "fonte": "https://xeno-canto.org/366048",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Canapiglia - Mareca strepera XC681380.m4a": {
+  "autore": "Joost van Bruggen",
+  "id": "XC681380",
+  "fonte": "https://xeno-canto.org/681380",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call, nocturnal flight call",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Canapiglia - Mareca strepera XC198953.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC198953",
+  "fonte": "https://xeno-canto.org/198953",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Poland"
+ },
+ "Uccelli/Cannaiola - Acrocephalus scirpaceus XC1007377.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1007377",
+  "fonte": "https://xeno-canto.org/1007377",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cannaiola - Acrocephalus scirpaceus XC923544.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC923544",
+  "fonte": "https://xeno-canto.org/923544",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Capinera - Sylvia atricapilla XC1155453.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1155453",
+  "fonte": "https://xeno-canto.org/1155453",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Capinera - Sylvia atricapilla XC1153448.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1153448",
+  "fonte": "https://xeno-canto.org/1153448",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Capovaccaio - Neophron percnopterus XC1091993.m4a": {
+  "autore": "Mischa Keijmel",
+  "id": "XC1091993",
+  "fonte": "https://xeno-canto.org/1091993",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Yemen"
+ },
+ "Uccelli/Cardellino - Carduelis carduelis XC1007384.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1007384",
+  "fonte": "https://xeno-canto.org/1007384",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cardellino - Carduelis carduelis XC1145343.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1145343",
+  "fonte": "https://xeno-canto.org/1145343",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cavaliere d'Italia - Himantopus himantopus XC1176087.m4a": {
+  "autore": "Jouan Flavien",
+  "id": "XC1176087",
+  "fonte": "https://xeno-canto.org/1176087",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, nocturnal flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cavaliere d'Italia - Himantopus himantopus XC1093727.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1093727",
+  "fonte": "https://xeno-canto.org/1093727",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cincia bigia - Poecile palustris XC750319.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC750319",
+  "fonte": "https://xeno-canto.org/750319",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cincia bigia - Poecile palustris XC689005.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC689005",
+  "fonte": "https://xeno-canto.org/689005",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cincia mora - Periparus ater XC986086.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC986086",
+  "fonte": "https://xeno-canto.org/986086",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cincia mora - Periparus ater XC992476.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC992476",
+  "fonte": "https://xeno-canto.org/992476",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cinciallegra - Parus major XC1092333.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1092333",
+  "fonte": "https://xeno-canto.org/1092333",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cinciallegra - Parus major XC992471.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC992471",
+  "fonte": "https://xeno-canto.org/992471",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Civetta - Athene noctua XC940733.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC940733",
+  "fonte": "https://xeno-canto.org/940733",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Civetta - Athene noctua XC942232.m4a": {
+  "autore": "Dimitri",
+  "id": "XC942232",
+  "fonte": "https://xeno-canto.org/942232",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codibugnolo - Aegithalos caudatus XC394142.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394142",
+  "fonte": "https://xeno-canto.org/394142",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codibugnolo - Aegithalos caudatus XC394144.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394144",
+  "fonte": "https://xeno-canto.org/394144",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirosso spazzacamino - Phoenicurus ochruros XC745021.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC745021",
+  "fonte": "https://xeno-canto.org/745021",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirosso spazzacamino - Phoenicurus ochruros XC937502.m4a": {
+  "autore": "Michael John O Mahony",
+  "id": "XC937502",
+  "fonte": "https://xeno-canto.org/937502",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Spain"
+ },
+ "Uccelli/Codone - Anas acuta XC510670.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510670",
+  "fonte": "https://xeno-canto.org/510670",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codone - Anas acuta XC106943.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC106943",
+  "fonte": "https://xeno-canto.org/106943",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Corriere piccolo - Charadrius dubius XC130595.m4a": {
+  "autore": "maudoc",
+  "id": "XC130595",
+  "fonte": "https://xeno-canto.org/130595",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "flight call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Corriere piccolo - Charadrius dubius XC265253.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC265253",
+  "fonte": "https://xeno-canto.org/265253",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Corvo imperiale - Corvus corax XC1082755.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1082755",
+  "fonte": "https://xeno-canto.org/1082755",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, wing beats",
+  "paese": "Sweden"
+ },
+ "Uccelli/Corvo imperiale - Corvus corax XC1082749.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1082749",
+  "fonte": "https://xeno-canto.org/1082749",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, wing beats",
+  "paese": "Sweden"
+ },
+ "Uccelli/Coturnice - Alectoris graeca XC181585.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC181585",
+  "fonte": "https://xeno-canto.org/181585",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Coturnice - Alectoris graeca XC667020.m4a": {
+  "autore": "Giuseppe Speranza",
+  "id": "XC667020",
+  "fonte": "https://xeno-canto.org/667020",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cuculo - Cuculus canorus XC103075.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC103075",
+  "fonte": "https://xeno-canto.org/103075",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cuculo - Cuculus canorus XC316331.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC316331",
+  "fonte": "https://xeno-canto.org/316331",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Culbianco - Oenanthe oenanthe XC254090.m4a": {
+  "autore": "maudoc",
+  "id": "XC254090",
+  "fonte": "https://xeno-canto.org/254090",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Culbianco - Oenanthe oenanthe XC375835.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC375835",
+  "fonte": "https://xeno-canto.org/375835",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Falco di palude - Circus aeruginosus XC592702.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC592702",
+  "fonte": "https://xeno-canto.org/592702",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, flight call",
+  "paese": "Poland"
+ },
+ "Uccelli/Falco di palude - Circus aeruginosus XC84012.m4a": {
+  "autore": "Patrik Åberg",
+  "id": "XC84012",
+  "fonte": "https://xeno-canto.org/84012",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Falco pellegrino - Falco peregrinus XC918400.m4a": {
+  "autore": "Giuseppe Speranza",
+  "id": "XC918400",
+  "fonte": "https://xeno-canto.org/918400",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Italy"
+ },
+ "Uccelli/Falco pellegrino - Falco peregrinus XC1073395.m4a": {
+  "autore": "Jessica Peruzzo",
+  "id": "XC1073395",
+  "fonte": "https://xeno-canto.org/1073395",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fischione - Mareca penelope XC709032.m4a": {
+  "autore": "Susanne Kuijpers",
+  "id": "XC709032",
+  "fonte": "https://xeno-canto.org/709032",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Fischione - Mareca penelope XC872897.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC872897",
+  "fonte": "https://xeno-canto.org/872897",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Fistione turco - Netta rufina XC407509.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC407509",
+  "fonte": "https://xeno-canto.org/407509",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fistione turco - Netta rufina XC96321.m4a": {
+  "autore": "maudoc",
+  "id": "XC96321",
+  "fonte": "https://xeno-canto.org/96321",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Francolino di monte - Tetrastes bonasia XC946780.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC946780",
+  "fonte": "https://xeno-canto.org/946780",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "duet, song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Francolino di monte - Tetrastes bonasia XC676860.m4a": {
+  "autore": "Baltasar Pinheiro",
+  "id": "XC676860",
+  "fonte": "https://xeno-canto.org/676860",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Fraticello - Sternula albifrons XC1000180.m4a": {
+  "autore": "Christian Kerihuel",
+  "id": "XC1000180",
+  "fonte": "https://xeno-canto.org/1000180",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fraticello - Sternula albifrons XC1027437.m4a": {
+  "autore": "Arjun Dutta",
+  "id": "XC1027437",
+  "fonte": "https://xeno-canto.org/1027437",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Portugal"
+ },
+ "Uccelli/Fringuello - Fringilla coelebs XC1145353.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1145353",
+  "fonte": "https://xeno-canto.org/1145353",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Fringuello - Fringilla coelebs XC1145351.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1145351",
+  "fonte": "https://xeno-canto.org/1145351",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "imitation, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano comune - Chroicocephalus ridibundus XC957597.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC957597",
+  "fonte": "https://xeno-canto.org/957597",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano comune - Chroicocephalus ridibundus XC642616.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC642616",
+  "fonte": "https://xeno-canto.org/642616",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Gallinella d'acqua - Gallinula chloropus XC510589.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510589",
+  "fonte": "https://xeno-canto.org/510589",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gallinella d'acqua - Gallinula chloropus XC991054.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC991054",
+  "fonte": "https://xeno-canto.org/991054",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Gallo cedrone - Tetrao urogallus XC708346.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC708346",
+  "fonte": "https://xeno-canto.org/708346",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Gallo cedrone - Tetrao urogallus XC611478.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC611478",
+  "fonte": "https://xeno-canto.org/611478",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Garzetta - Egretta garzetta XC800990.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC800990",
+  "fonte": "https://xeno-canto.org/800990",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, mating calls on nest",
+  "paese": "Italy"
+ },
+ "Uccelli/Garzetta - Egretta garzetta XC842808.m4a": {
+  "autore": "Ray Tsu 诸仁",
+  "id": "XC842808",
+  "fonte": "https://xeno-canto.org/842808",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "China"
+ },
+ "Uccelli/Gazza - Pica pica XC814637.m4a": {
+  "autore": "Uku Paal",
+  "id": "XC814637",
+  "fonte": "https://xeno-canto.org/814637",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Estonia"
+ },
+ "Uccelli/Gazza - Pica pica XC1059919.m4a": {
+  "autore": "Mark Plummer",
+  "id": "XC1059919",
+  "fonte": "https://xeno-canto.org/1059919",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Germano reale - Anas platyrhynchos XC625373.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC625373",
+  "fonte": "https://xeno-canto.org/625373",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call",
+  "paese": "Belgium"
+ },
+ "Uccelli/Germano reale - Anas platyrhynchos XC497809.m4a": {
+  "autore": "Olivier SWIFT",
+  "id": "XC497809",
+  "fonte": "https://xeno-canto.org/497809",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Gheppio - Falco tinnunculus XC943186.m4a": {
+  "autore": "Paul Bourdin",
+  "id": "XC943186",
+  "fonte": "https://xeno-canto.org/943186",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gheppio - Falco tinnunculus XC1032770.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1032770",
+  "fonte": "https://xeno-canto.org/1032770",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Ghiandaia - Garrulus glandarius XC938020.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC938020",
+  "fonte": "https://xeno-canto.org/938020",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Ghiandaia - Garrulus glandarius XC1076631.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC1076631",
+  "fonte": "https://xeno-canto.org/1076631",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Ghiandaia marina - Coracias garrulus XC1001169.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1001169",
+  "fonte": "https://xeno-canto.org/1001169",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Ghiandaia marina - Coracias garrulus XC255736.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC255736",
+  "fonte": "https://xeno-canto.org/255736",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Grifone - Gyps fulvus XC542056.m4a": {
+  "autore": "Pere Josa",
+  "id": "XC542056",
+  "fonte": "https://xeno-canto.org/542056",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Spain"
+ },
+ "Uccelli/Grifone - Gyps fulvus XC542053.m4a": {
+  "autore": "Pere Josa",
+  "id": "XC542053",
+  "fonte": "https://xeno-canto.org/542053",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Spain"
+ },
+ "Uccelli/Gufo comune - Asio otus XC573977.m4a": {
+  "autore": "Giuseppe Speranza",
+  "id": "XC573977",
+  "fonte": "https://xeno-canto.org/573977",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gufo comune - Asio otus XC573978.m4a": {
+  "autore": "Giuseppe Speranza",
+  "id": "XC573978",
+  "fonte": "https://xeno-canto.org/573978",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Lucherino - Spinus spinus XC377480.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC377480",
+  "fonte": "https://xeno-canto.org/377480",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Lucherino - Spinus spinus XC883090.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC883090",
+  "fonte": "https://xeno-canto.org/883090",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, subsong",
+  "paese": "Italy"
+ },
+ "Uccelli/Merlo - Turdus merula XC1194492.m4a": {
+  "autore": "Amselforscher",
+  "id": "XC1194492",
+  "fonte": "https://xeno-canto.org/1194492",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "dawn song",
+  "paese": "Germany"
+ },
+ "Uccelli/Merlo - Turdus merula XC1189622.m4a": {
+  "autore": "Astrid Cervantes",
+  "id": "XC1189622",
+  "fonte": "https://xeno-canto.org/1189622",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "Belgium"
+ },
+ "Uccelli/Moretta - Aythya fuligula XC912695.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC912695",
+  "fonte": "https://xeno-canto.org/912695",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Moretta - Aythya fuligula XC590634.m4a": {
+  "autore": "Simon Elliott",
+  "id": "XC590634",
+  "fonte": "https://xeno-canto.org/590634",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Moriglione - Aythya ferina XC993069.m4a": {
+  "autore": "Maurizio Sighele (maudoc)",
+  "id": "XC993069",
+  "fonte": "https://xeno-canto.org/993069",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Moriglione - Aythya ferina XC609403.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC609403",
+  "fonte": "https://xeno-canto.org/609403",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Poland"
+ },
+ "Uccelli/Nibbio bruno - Milvus migrans XC643685.m4a": {
+  "autore": "Sunny Tseng",
+  "id": "XC643685",
+  "fonte": "https://xeno-canto.org/643685",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Taiwan"
+ },
+ "Uccelli/Nibbio bruno - Milvus migrans XC1177834.m4a": {
+  "autore": "He Wenjin",
+  "id": "XC1177834",
+  "fonte": "https://xeno-canto.org/1177834",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "China"
+ },
+ "Uccelli/Nibbio reale - Milvus milvus XC379840.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC379840",
+  "fonte": "https://xeno-canto.org/379840",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Nibbio reale - Milvus milvus XC784554.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC784554",
+  "fonte": "https://xeno-canto.org/784554",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Nitticora - Nycticorax nycticorax XC1177718.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1177718",
+  "fonte": "https://xeno-canto.org/1177718",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Nitticora - Nycticorax nycticorax XC1136803.m4a": {
+  "autore": "Simon Gillings",
+  "id": "XC1136803",
+  "fonte": "https://xeno-canto.org/1136803",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Nocciolaia - Nucifraga caryocatactes XC388968.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC388968",
+  "fonte": "https://xeno-canto.org/388968",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Nocciolaia - Nucifraga caryocatactes XC1066001.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC1066001",
+  "fonte": "https://xeno-canto.org/1066001",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Oca selvatica - Anser anser XC780312.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC780312",
+  "fonte": "https://xeno-canto.org/780312",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, squeaky calls",
+  "paese": "France"
+ },
+ "Uccelli/Oca selvatica - Anser anser XC896887.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC896887",
+  "fonte": "https://xeno-canto.org/896887",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Parrocchetto dal collare - Psittacula krameri XC1052529.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1052529",
+  "fonte": "https://xeno-canto.org/1052529",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Parrocchetto dal collare - Psittacula krameri XC1050336.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC1050336",
+  "fonte": "https://xeno-canto.org/1050336",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Parrocchetto monaco - Myiopsitta monachus XC744185.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC744185",
+  "fonte": "https://xeno-canto.org/744185",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Parrocchetto monaco - Myiopsitta monachus XC319581.m4a": {
+  "autore": "angelo nitti",
+  "id": "XC319581",
+  "fonte": "https://xeno-canto.org/319581",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera d'Italia - Passer italiae XC995978.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC995978",
+  "fonte": "https://xeno-canto.org/995978",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera d'Italia - Passer italiae XC936376.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC936376",
+  "fonte": "https://xeno-canto.org/936376",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, flight call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera scopaiola - Prunella modularis XC1104066.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1104066",
+  "fonte": "https://xeno-canto.org/1104066",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Passera scopaiola - Prunella modularis XC1011602.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1011602",
+  "fonte": "https://xeno-canto.org/1011602",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Pavoncella - Vanellus vanellus XC385263.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC385263",
+  "fonte": "https://xeno-canto.org/385263",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pavoncella - Vanellus vanellus XC448690.m4a": {
+  "autore": "Patrik Åberg",
+  "id": "XC448690",
+  "fonte": "https://xeno-canto.org/448690",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Peppola - Fringilla montifringilla XC190074.m4a": {
+  "autore": "Tomek Tumiel",
+  "id": "XC190074",
+  "fonte": "https://xeno-canto.org/190074",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Finland"
+ },
+ "Uccelli/Peppola - Fringilla montifringilla XC571294.m4a": {
+  "autore": "Hans Norelius",
+  "id": "XC571294",
+  "fonte": "https://xeno-canto.org/571294",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Pettirosso - Erithacus rubecula XC1101232.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1101232",
+  "fonte": "https://xeno-canto.org/1101232",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Pettirosso - Erithacus rubecula XC1179431.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1179431",
+  "fonte": "https://xeno-canto.org/1179431",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song, wingbeats",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Picchio cenerino - Picus canus XC987640.m4a": {
+  "autore": "Maurizio Sighele (maudoc)",
+  "id": "XC987640",
+  "fonte": "https://xeno-canto.org/987640",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio cenerino - Picus canus XC1134874.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1134874",
+  "fonte": "https://xeno-canto.org/1134874",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Greece"
+ },
+ "Uccelli/Picchio muraiolo - Tichodroma muraria XC734832.m4a": {
+  "autore": "Magnus Hellström",
+  "id": "XC734832",
+  "fonte": "https://xeno-canto.org/734832",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio muraiolo - Tichodroma muraria XC1059454.mp3": {
+  "autore": "Maxime Raux",
+  "id": "XC1059454",
+  "fonte": "https://xeno-canto.org/1059454",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Picchio muratore - Sitta europaea XC707395.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC707395",
+  "fonte": "https://xeno-canto.org/707395",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio muratore - Sitta europaea XC709151.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC709151",
+  "fonte": "https://xeno-canto.org/709151",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, drumming",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio nero - Dryocopus martius XC1087395.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1087395",
+  "fonte": "https://xeno-canto.org/1087395",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "drumming, duet",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio nero - Dryocopus martius XC807416.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC807416",
+  "fonte": "https://xeno-canto.org/807416",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "drumming",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio rosso maggiore - Dendrocopos major XC1006394.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1006394",
+  "fonte": "https://xeno-canto.org/1006394",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio rosso maggiore - Dendrocopos major XC1006396.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1006396",
+  "fonte": "https://xeno-canto.org/1006396",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio verde - Picus viridis XC442293.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC442293",
+  "fonte": "https://xeno-canto.org/442293",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio verde - Picus viridis XC631059.m4a": {
+  "autore": "Timo Roeke",
+  "id": "XC631059",
+  "fonte": "https://xeno-canto.org/631059",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Poiana - Buteo buteo XC533173.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC533173",
+  "fonte": "https://xeno-canto.org/533173",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Poland"
+ },
+ "Uccelli/Poiana - Buteo buteo XC612697.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC612697",
+  "fonte": "https://xeno-canto.org/612697",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, social call",
+  "paese": "Poland"
+ },
+ "Uccelli/Prispolone - Anthus trivialis XC1080903.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1080903",
+  "fonte": "https://xeno-canto.org/1080903",
+  "licenza": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "tipo": "singing",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Prispolone - Anthus trivialis XC910117.m4a": {
+  "autore": "Olivier SWIFT, Hélène CARTAUD",
+  "id": "XC910117",
+  "fonte": "https://xeno-canto.org/910117",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Rigogolo - Oriolus oriolus XC67356.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC67356",
+  "fonte": "https://xeno-canto.org/67356",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rigogolo - Oriolus oriolus XC578404.m4a": {
+  "autore": "Marco Preziosi",
+  "id": "XC578404",
+  "fonte": "https://xeno-canto.org/578404",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondine - Hirundo rustica XC1091716.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1091716",
+  "fonte": "https://xeno-canto.org/1091716",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondine - Hirundo rustica XC823733.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC823733",
+  "fonte": "https://xeno-canto.org/823733",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone - Apus apus XC493899.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC493899",
+  "fonte": "https://xeno-canto.org/493899",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone - Apus apus XC560763.m4a": {
+  "autore": "Enrico Carta",
+  "id": "XC560763",
+  "fonte": "https://xeno-canto.org/560763",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Smergo maggiore - Mergus merganser XC1168280.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1168280",
+  "fonte": "https://xeno-canto.org/1168280",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Finland"
+ },
+ "Uccelli/Smergo maggiore - Mergus merganser XC130819.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC130819",
+  "fonte": "https://xeno-canto.org/130819",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Sparviere - Accipiter nisus XC105815.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC105815",
+  "fonte": "https://xeno-canto.org/105815",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sparviere - Accipiter nisus XC666227.m4a": {
+  "autore": "Jessica Peruzzo",
+  "id": "XC666227",
+  "fonte": "https://xeno-canto.org/666227",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Spatola bianca - Platalea leucorodia XC663608.m4a": {
+  "autore": "Susanne Kuijpers",
+  "id": "XC663608",
+  "fonte": "https://xeno-canto.org/663608",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Spatola bianca - Platalea leucorodia XC986497.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC986497",
+  "fonte": "https://xeno-canto.org/986497",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "France"
+ },
+ "Uccelli/Starna - Perdix perdix XC1043099.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1043099",
+  "fonte": "https://xeno-canto.org/1043099",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Starna - Perdix perdix XC1043100.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1043100",
+  "fonte": "https://xeno-canto.org/1043100",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Sterna comune - Sterna hirundo XC356373.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC356373",
+  "fonte": "https://xeno-canto.org/356373",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call, threat call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterna comune - Sterna hirundo XC356374.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC356374",
+  "fonte": "https://xeno-canto.org/356374",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Stiaccino - Saxicola rubetra XC803189.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC803189",
+  "fonte": "https://xeno-canto.org/803189",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Stiaccino - Saxicola rubetra XC660937.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC660937",
+  "fonte": "https://xeno-canto.org/660937",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Succiacapre - Caprimulgus europaeus XC996445.m4a": {
+  "autore": "Luca Baghino",
+  "id": "XC996445",
+  "fonte": "https://xeno-canto.org/996445",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Succiacapre - Caprimulgus europaeus XC1016513.m4a": {
+  "autore": "Dario Palmas",
+  "id": "XC1016513",
+  "fonte": "https://xeno-canto.org/1016513",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Taccola - Coloeus monedula XC1052519.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1052519",
+  "fonte": "https://xeno-canto.org/1052519",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Taccola - Coloeus monedula XC695879.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC695879",
+  "fonte": "https://xeno-canto.org/695879",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, birds at nocturnal rest site (roost), group chatter",
+  "paese": "Italy"
+ },
+ "Uccelli/Tarabuso - Botaurus stellaris XC661212.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC661212",
+  "fonte": "https://xeno-canto.org/661212",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tarabuso - Botaurus stellaris XC661211.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC661211",
+  "fonte": "https://xeno-canto.org/661211",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Topino - Riparia riparia XC1001819.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1001819",
+  "fonte": "https://xeno-canto.org/1001819",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Topino - Riparia riparia XC263981.m4a": {
+  "autore": "Terje Kolaas",
+  "id": "XC263981",
+  "fonte": "https://xeno-canto.org/263981",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call, flight call, song",
+  "paese": "Norway"
+ },
+ "Uccelli/Torcicollo - Jynx torquilla XC894411.m4a": {
+  "autore": "Giuseppe Platania",
+  "id": "XC894411",
+  "fonte": "https://xeno-canto.org/894411",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Torcicollo - Jynx torquilla XC311566.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC311566",
+  "fonte": "https://xeno-canto.org/311566",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tordo bottaccio - Turdus philomelos XC1149758.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1149758",
+  "fonte": "https://xeno-canto.org/1149758",
+  "licenza": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "tipo": "song",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Tordo bottaccio - Turdus philomelos XC1136895.m4a": {
+  "autore": "Walter Wallner",
+  "id": "XC1136895",
+  "fonte": "https://xeno-canto.org/1136895",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Austria"
+ },
+ "Uccelli/Tortora dal collare - Streptopelia decaocto XC1015095.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1015095",
+  "fonte": "https://xeno-canto.org/1015095",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Tortora dal collare - Streptopelia decaocto XC1015094.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1015094",
+  "fonte": "https://xeno-canto.org/1015094",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Upupa - Upupa epops XC385253.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC385253",
+  "fonte": "https://xeno-canto.org/385253",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Upupa - Upupa epops XC385254.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC385254",
+  "fonte": "https://xeno-canto.org/385254",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Usignolo comune - Luscinia megarhynchos XC1144987.m4a": {
+  "autore": "Luca Baghino",
+  "id": "XC1144987",
+  "fonte": "https://xeno-canto.org/1144987",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Usignolo comune - Luscinia megarhynchos XC1102951.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1102951",
+  "fonte": "https://xeno-canto.org/1102951",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Verzellino - Serinus serinus XC366084.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366084",
+  "fonte": "https://xeno-canto.org/366084",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Verzellino - Serinus serinus XC366082.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366082",
+  "fonte": "https://xeno-canto.org/366082",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Zigolo giallo - Emberiza citrinella XC981978.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC981978",
+  "fonte": "https://xeno-canto.org/981978",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Zigolo giallo - Emberiza citrinella XC985932.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC985932",
+  "fonte": "https://xeno-canto.org/985932",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Aquila minore - Hieraaetus pennatus XC120365.m4a": {
+  "autore": "Patrick Franke",
+  "id": "XC120365",
+  "fonte": "https://xeno-canto.org/120365",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call, advertising call",
+  "paese": "Kazakhstan"
+ },
+ "Uccelli/Aquila minore - Hieraaetus pennatus XC120362.m4a": {
+  "autore": "Patrick Franke",
+  "id": "XC120362",
+  "fonte": "https://xeno-canto.org/120362",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call, advertising call",
+  "paese": "Kazakhstan"
+ },
+ "Uccelli/Cesena - Turdus pilaris XC772737.m4a": {
+  "autore": "Jocce Ekstrom",
+  "id": "XC772737",
+  "fonte": "https://xeno-canto.org/772737",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Cesena - Turdus pilaris XC686579.m4a": {
+  "autore": "Niels Van Doninck",
+  "id": "XC686579",
+  "fonte": "https://xeno-canto.org/686579",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Norway"
+ },
+ "Uccelli/Colombaccio - Columba palumbus XC394164.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394164",
+  "fonte": "https://xeno-canto.org/394164",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Colombaccio - Columba palumbus XC245681.m4a": {
+  "autore": "David Bissett",
+  "id": "XC245681",
+  "fonte": "https://xeno-canto.org/245681",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "wing clapping",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Cornacchia grigia - Corvus cornix XC1180273.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1180273",
+  "fonte": "https://xeno-canto.org/1180273",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cornacchia grigia - Corvus cornix XC1192926.m4a": {
+  "autore": "Johannes Worona",
+  "id": "XC1192926",
+  "fonte": "https://xeno-canto.org/1192926",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Germany"
+ },
+ "Uccelli/Fanello - Linaria cannabina XC696533.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC696533",
+  "fonte": "https://xeno-canto.org/696533",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Fanello - Linaria cannabina XC510681.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510681",
+  "fonte": "https://xeno-canto.org/510681",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Fiorrancino - Regulus ignicapilla XC1082659.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1082659",
+  "fonte": "https://xeno-canto.org/1082659",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Fiorrancino - Regulus ignicapilla XC1144809.m4a": {
+  "autore": "Rafael Costas",
+  "id": "XC1144809",
+  "fonte": "https://xeno-canto.org/1144809",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Spain"
+ },
+ "Uccelli/Gabbiano corso - Ichthyaetus audouinii XC999432.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC999432",
+  "fonte": "https://xeno-canto.org/999432",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano corso - Ichthyaetus audouinii XC994448.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC994448",
+  "fonte": "https://xeno-canto.org/994448",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Luì piccolo - Phylloscopus collybita XC1195136.m4a": {
+  "autore": "Tim Caldicott",
+  "id": "XC1195136",
+  "fonte": "https://xeno-canto.org/1195136",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Luì piccolo - Phylloscopus collybita XC1195022.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1195022",
+  "fonte": "https://xeno-canto.org/1195022",
+  "licenza": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "tipo": "song",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Moretta tabaccata - Aythya nyroca XC296088.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296088",
+  "fonte": "https://xeno-canto.org/296088",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Moretta tabaccata - Aythya nyroca XC296090.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296090",
+  "fonte": "https://xeno-canto.org/296090",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Spioncello - Anthus spinoletta XC1049653.m4a": {
+  "autore": "Xavier Riera",
+  "id": "XC1049653",
+  "fonte": "https://xeno-canto.org/1049653",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Spioncello - Anthus spinoletta XC1023828.m4a": {
+  "autore": "Paul Driver",
+  "id": "XC1023828",
+  "fonte": "https://xeno-canto.org/1023828",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Italy"
+ },
+ "Uccelli/Strillozzo - Emberiza calandra XC715847.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC715847",
+  "fonte": "https://xeno-canto.org/715847",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Strillozzo - Emberiza calandra XC686707.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC686707",
+  "fonte": "https://xeno-canto.org/686707",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tordela - Turdus viscivorus XC959266.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC959266",
+  "fonte": "https://xeno-canto.org/959266",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Tordela - Turdus viscivorus XC990277.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC990277",
+  "fonte": "https://xeno-canto.org/990277",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tordo sassello - Turdus iliacus XC991440.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC991440",
+  "fonte": "https://xeno-canto.org/991440",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Tordo sassello - Turdus iliacus XC1156372.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1156372",
+  "fonte": "https://xeno-canto.org/1156372",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Tottavilla - Lullula arborea XC510593.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510593",
+  "fonte": "https://xeno-canto.org/510593",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tottavilla - Lullula arborea XC510597.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510597",
+  "fonte": "https://xeno-canto.org/510597",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song, song flight",
+  "paese": "Italy"
+ },
+ "Uccelli/Voltolino - Porzana porzana XC468019.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC468019",
+  "fonte": "https://xeno-canto.org/468019",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Voltolino - Porzana porzana XC571222.m4a": {
+  "autore": "Milosz Cousens",
+  "id": "XC571222",
+  "fonte": "https://xeno-canto.org/571222",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Poland"
+ },
+ "Uccelli/Zigolo nero - Emberiza cirlus XC715784.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC715784",
+  "fonte": "https://xeno-canto.org/715784",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Zigolo nero - Emberiza cirlus XC534801.m4a": {
+  "autore": "Jessica Peruzzo",
+  "id": "XC534801",
+  "fonte": "https://xeno-canto.org/534801",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Astore - Astur gentilis XC1177699.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1177699",
+  "fonte": "https://xeno-canto.org/1177699",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Astore - Astur gentilis XC688612.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC688612",
+  "fonte": "https://xeno-canto.org/688612",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Poland"
+ },
+ "Uccelli/Averla piccola - Lanius collurio XC1024825.m4a": {
+  "autore": "Sauro Giannerini",
+  "id": "XC1024825",
+  "fonte": "https://xeno-canto.org/1024825",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nesting-call",
+  "paese": "Italy"
+ },
+ "Uccelli/Averla piccola - Lanius collurio XC394210.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394210",
+  "fonte": "https://xeno-canto.org/394210",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Avocetta comune - Recurvirostra avosetta XC360194.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC360194",
+  "fonte": "https://xeno-canto.org/360194",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Avocetta comune - Recurvirostra avosetta XC740258.m4a": {
+  "autore": "Uku Paal",
+  "id": "XC740258",
+  "fonte": "https://xeno-canto.org/740258",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, flight call",
+  "paese": "Estonia"
+ },
+ "Uccelli/Barbagianni comune - Tyto alba XC1075380.m4a": {
+  "autore": "Olivier SWIFT",
+  "id": "XC1075380",
+  "fonte": "https://xeno-canto.org/1075380",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Barbagianni comune - Tyto alba XC1086470.m4a": {
+  "autore": "Bruno Jonge Poerink",
+  "id": "XC1086470",
+  "fonte": "https://xeno-canto.org/1086470",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Netherlands"
+ },
+ "Uccelli/Chiurlo maggiore - Numenius arquata XC1193993.m4a": {
+  "autore": "Paul Kelly",
+  "id": "XC1193993",
+  "fonte": "https://xeno-canto.org/1193993",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Ireland"
+ },
+ "Uccelli/Chiurlo maggiore - Numenius arquata XC832849.m4a": {
+  "autore": "Agris Celmins",
+  "id": "XC832849",
+  "fonte": "https://xeno-canto.org/832849",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Finland"
+ },
+ "Uccelli/Cinciarella - Cyanistes caeruleus XC972599.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC972599",
+  "fonte": "https://xeno-canto.org/972599",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cinciarella - Cyanistes caeruleus XC972604.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC972604",
+  "fonte": "https://xeno-canto.org/972604",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cormorano comune - Phalacrocorax carbo XC800983.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC800983",
+  "fonte": "https://xeno-canto.org/800983",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, call, flight call, landing on nest, mating",
+  "paese": "Italy"
+ },
+ "Uccelli/Cormorano comune - Phalacrocorax carbo XC801047.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC801047",
+  "fonte": "https://xeno-canto.org/801047",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, flight call, landing on nest, mating calls, Wingbeat",
+  "paese": "Italy"
+ },
+ "Uccelli/Cornacchia - Corvus corone XC470441.m4a": {
+  "autore": "Jérémy Simar",
+  "id": "XC470441",
+  "fonte": "https://xeno-canto.org/470441",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Belgium"
+ },
+ "Uccelli/Cornacchia - Corvus corone XC660973.m4a": {
+  "autore": "Cedric Mroczko",
+  "id": "XC660973",
+  "fonte": "https://xeno-canto.org/660973",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Corvo comune - Corvus frugilegus XC334940.m4a": {
+  "autore": "Krzysztof Deoniziak",
+  "id": "XC334940",
+  "fonte": "https://xeno-canto.org/334940",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Corvo comune - Corvus frugilegus XC767313.m4a": {
+  "autore": "SonoNatura",
+  "id": "XC767313",
+  "fonte": "https://xeno-canto.org/767313",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Spain"
+ },
+ "Uccelli/Crociere comune - Loxia curvirostra XC1098385.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1098385",
+  "fonte": "https://xeno-canto.org/1098385",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, flight call, excitement call",
+  "paese": "Morocco"
+ },
+ "Uccelli/Crociere comune - Loxia curvirostra XC837963.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC837963",
+  "fonte": "https://xeno-canto.org/837963",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Fagiano comune - Phasianus colchicus XC170681.m4a": {
+  "autore": "maudoc",
+  "id": "XC170681",
+  "fonte": "https://xeno-canto.org/170681",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Fagiano comune - Phasianus colchicus XC593135.m4a": {
+  "autore": "Enrico Carta",
+  "id": "XC593135",
+  "fonte": "https://xeno-canto.org/593135",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pecchiaiolo occidentale - Pernis apivorus XC492094.m4a": {
+  "autore": "Giovanni Boano",
+  "id": "XC492094",
+  "fonte": "https://xeno-canto.org/492094",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pecchiaiolo occidentale - Pernis apivorus XC822433.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC822433",
+  "fonte": "https://xeno-canto.org/822433",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Folaga comune - Fulica atra XC1082827.m4a": {
+  "autore": "Olivier SWIFT",
+  "id": "XC1082827",
+  "fonte": "https://xeno-canto.org/1082827",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Folaga comune - Fulica atra XC1188001.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1188001",
+  "fonte": "https://xeno-canto.org/1188001",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Fratino - Anarhynchus alexandrinus XC1021942.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1021942",
+  "fonte": "https://xeno-canto.org/1021942",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Bahrain"
+ },
+ "Uccelli/Fratino - Anarhynchus alexandrinus XC1066288.m4a": {
+  "autore": "Esperanza Poveda",
+  "id": "XC1066288",
+  "fonte": "https://xeno-canto.org/1066288",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, song",
+  "paese": "Spain"
+ },
+ "Uccelli/Frosone comune - Coccothraustes coccothraustes XC529760.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC529760",
+  "fonte": "https://xeno-canto.org/529760",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, distress call",
+  "paese": "Italy"
+ },
+ "Uccelli/Frosone comune - Coccothraustes coccothraustes XC711213.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC711213",
+  "fonte": "https://xeno-canto.org/711213",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Gabbiano reale zampegialle - Larus michahellis XC958076.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC958076",
+  "fonte": "https://xeno-canto.org/958076",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano reale zampegialle - Larus michahellis XC958077.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC958077",
+  "fonte": "https://xeno-canto.org/958077",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Avvoltoio barbuto - Gypaetus barbatus XC937981.m4a": {
+  "autore": "Thomas SIGNEAU",
+  "id": "XC937981",
+  "fonte": "https://xeno-canto.org/937981",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "France"
+ },
+ "Uccelli/Avvoltoio barbuto - Gypaetus barbatus XC937989.m4a": {
+  "autore": "Thomas SIGNEAU",
+  "id": "XC937989",
+  "fonte": "https://xeno-canto.org/937989",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "France"
+ },
+ "Uccelli/Gracchio corallino - Pyrrhocorax pyrrhocorax XC1055355.m4a": {
+  "autore": "Thierry THOMAS",
+  "id": "XC1055355",
+  "fonte": "https://xeno-canto.org/1055355",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, wing beats",
+  "paese": "France"
+ },
+ "Uccelli/Gracchio corallino - Pyrrhocorax pyrrhocorax XC1145359.m4a": {
+  "autore": "Dimitri",
+  "id": "XC1145359",
+  "fonte": "https://xeno-canto.org/1145359",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gruccione - Merops apiaster XC744996.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC744996",
+  "fonte": "https://xeno-canto.org/744996",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gruccione - Merops apiaster XC910218.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC910218",
+  "fonte": "https://xeno-canto.org/910218",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Lodolaio euroasiatico - Falco subbuteo XC39643.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC39643",
+  "fonte": "https://xeno-canto.org/39643",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Lodolaio euroasiatico - Falco subbuteo XC747503.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC747503",
+  "fonte": "https://xeno-canto.org/747503",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Luì verde - Phylloscopus sibilatrix XC899723.m4a": {
+  "autore": "W. Agster",
+  "id": "XC899723",
+  "fonte": "https://xeno-canto.org/899723",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Germany"
+ },
+ "Uccelli/Luì verde - Phylloscopus sibilatrix XC911174.m4a": {
+  "autore": "W. Agster",
+  "id": "XC911174",
+  "fonte": "https://xeno-canto.org/911174",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Germany"
+ },
+ "Uccelli/Mestolone comune - Spatula clypeata XC366028.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366028",
+  "fonte": "https://xeno-canto.org/366028",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Mestolone comune - Spatula clypeata XC696527.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC696527",
+  "fonte": "https://xeno-canto.org/696527",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, take flight, wing sound",
+  "paese": "Italy"
+ },
+ "Uccelli/Occhiocotto - Curruca melanocephala XC696545.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC696545",
+  "fonte": "https://xeno-canto.org/696545",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Occhiocotto - Curruca melanocephala XC715788.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC715788",
+  "fonte": "https://xeno-canto.org/715788",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Occhione comune - Burhinus oedicnemus XC1177881.m4a": {
+  "autore": "Alessandro Ghiggi",
+  "id": "XC1177881",
+  "fonte": "https://xeno-canto.org/1177881",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Occhione comune - Burhinus oedicnemus XC1177882.m4a": {
+  "autore": "Alessandro Ghiggi",
+  "id": "XC1177882",
+  "fonte": "https://xeno-canto.org/1177882",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, duet",
+  "paese": "Italy"
+ },
+ "Uccelli/Passero mattugio - Passer montanus XC700325.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC700325",
+  "fonte": "https://xeno-canto.org/700325",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Passero mattugio - Passer montanus XC710686.m4a": {
+  "autore": "Ray Tsu 诸仁",
+  "id": "XC710686",
+  "fonte": "https://xeno-canto.org/710686",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "China"
+ },
+ "Uccelli/Picchio rosso minore - Dryobates minor XC709149.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC709149",
+  "fonte": "https://xeno-canto.org/709149",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio rosso minore - Dryobates minor XC711601.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC711601",
+  "fonte": "https://xeno-canto.org/711601",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Colombo - Columba livia XC541143.m4a": {
+  "autore": "Marie-Lan Taÿ Pamart",
+  "id": "XC541143",
+  "fonte": "https://xeno-canto.org/541143",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Colombo - Columba livia XC726245.m4a": {
+  "autore": "Olivier SWIFT",
+  "id": "XC726245",
+  "fonte": "https://xeno-canto.org/726245",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Pigliamosche comune - Muscicapa striata XC144989.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC144989",
+  "fonte": "https://xeno-canto.org/144989",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pigliamosche comune - Muscicapa striata XC183092.m4a": {
+  "autore": "maudoc",
+  "id": "XC183092",
+  "fonte": "https://xeno-canto.org/183092",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Piro-piro piccolo - Actitis hypoleucos XC998237.m4a": {
+  "autore": "Eetu Paljakka",
+  "id": "XC998237",
+  "fonte": "https://xeno-canto.org/998237",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Finland"
+ },
+ "Uccelli/Piro-piro piccolo - Actitis hypoleucos XC999873.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC999873",
+  "fonte": "https://xeno-canto.org/999873",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Prispola - Anthus pratensis XC151259.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC151259",
+  "fonte": "https://xeno-canto.org/151259",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "flight call",
+  "paese": "Poland"
+ },
+ "Uccelli/Prispola - Anthus pratensis XC281345.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC281345",
+  "fonte": "https://xeno-canto.org/281345",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, call perched",
+  "paese": "Belgium"
+ },
+ "Uccelli/Porciglione eurasiatico - Rallus aquaticus XC1077699.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1077699",
+  "fonte": "https://xeno-canto.org/1077699",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Porciglione eurasiatico - Rallus aquaticus XC932351.m4a": {
+  "autore": "Mirko Tomasi",
+  "id": "XC932351",
+  "fonte": "https://xeno-canto.org/932351",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Quaglia comune - Coturnix coturnix XC814871.m4a": {
+  "autore": "Carlos Pereira",
+  "id": "XC814871",
+  "fonte": "https://xeno-canto.org/814871",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Portugal"
+ },
+ "Uccelli/Quaglia comune - Coturnix coturnix XC902633.m4a": {
+  "autore": "Kuzey Isik",
+  "id": "XC902633",
+  "fonte": "https://xeno-canto.org/902633",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Turkey"
+ },
+ "Uccelli/Rampichino comune - Certhia brachydactyla XC1085453.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1085453",
+  "fonte": "https://xeno-canto.org/1085453",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rampichino comune - Certhia brachydactyla XC1157693.m4a": {
+  "autore": "Krzysztof Deoniziak",
+  "id": "XC1157693",
+  "fonte": "https://xeno-canto.org/1157693",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Regolo comune - Regulus regulus XC712109.m4a": {
+  "autore": "Bastian Forkel",
+  "id": "XC712109",
+  "fonte": "https://xeno-canto.org/712109",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Germany"
+ },
+ "Uccelli/Regolo comune - Regulus regulus XC719851.m4a": {
+  "autore": "Elias A. Ryberg",
+  "id": "XC719851",
+  "fonte": "https://xeno-canto.org/719851",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Norway"
+ },
+ "Uccelli/Saltimpalo - Saxicola rubicola XC392685.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC392685",
+  "fonte": "https://xeno-canto.org/392685",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "South Africa"
+ },
+ "Uccelli/Saltimpalo - Saxicola rubicola XC652169.m4a": {
+  "autore": "Nature sounds by Simply Birding",
+  "id": "XC652169",
+  "fonte": "https://xeno-canto.org/652169",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call",
+  "paese": "South Africa"
+ },
+ "Uccelli/Scricciolo comune - Troglodytes troglodytes XC1011601.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1011601",
+  "fonte": "https://xeno-canto.org/1011601",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Scricciolo comune - Troglodytes troglodytes XC1075276.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1075276",
+  "fonte": "https://xeno-canto.org/1075276",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Sterpazzola - Curruca communis XC1007305.m4a": {
+  "autore": "Luca Fabbriccini",
+  "id": "XC1007305",
+  "fonte": "https://xeno-canto.org/1007305",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzola - Curruca communis XC910427.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC910427",
+  "fonte": "https://xeno-canto.org/910427",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Storno comune - Sturnus vulgaris XC842637.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC842637",
+  "fonte": "https://xeno-canto.org/842637",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Storno comune - Sturnus vulgaris XC883087.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC883087",
+  "fonte": "https://xeno-canto.org/883087",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, subsong, roost",
+  "paese": "Italy"
+ },
+ "Uccelli/Tarabusino - Botaurus minutus XC1050937.m4a": {
+  "autore": "MILLON Xavier",
+  "id": "XC1050937",
+  "fonte": "https://xeno-canto.org/1050937",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "France"
+ },
+ "Uccelli/Tarabusino - Botaurus minutus XC1188425.m4a": {
+  "autore": "Ernesto Occhiato",
+  "id": "XC1188425",
+  "fonte": "https://xeno-canto.org/1188425",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Verdone comune - Chloris chloris XC1168006.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1168006",
+  "fonte": "https://xeno-canto.org/1168006",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Finland"
+ },
+ "Uccelli/Verdone comune - Chloris chloris XC780470.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC780470",
+  "fonte": "https://xeno-canto.org/780470",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Airone bianco maggiore - Ardea alba XC144937.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC144937",
+  "fonte": "https://xeno-canto.org/144937",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Airone bianco maggiore - Ardea alba XC379832.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC379832",
+  "fonte": "https://xeno-canto.org/379832",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Airone rosso - Ardea purpurea XC1044923.m4a": {
+  "autore": "Sergi Carreras",
+  "id": "XC1044923",
+  "fonte": "https://xeno-canto.org/1044923",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "Spain"
+ },
+ "Uccelli/Airone rosso - Ardea purpurea XC928621.m4a": {
+  "autore": "Bosco Dies / BirdingAlbufera",
+  "id": "XC928621",
+  "fonte": "https://xeno-canto.org/928621",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "Spain"
+ },
+ "Uccelli/Aquila di Bonelli - Aquila fasciata XC112654.m4a": {
+  "autore": "Timo Janhonen",
+  "id": "XC112654",
+  "fonte": "https://xeno-canto.org/112654",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call",
+  "paese": "Oman"
+ },
+ "Uccelli/Aquila di Bonelli - Aquila fasciata XC792286.m4a": {
+  "autore": "SonoNatura",
+  "id": "XC792286",
+  "fonte": "https://xeno-canto.org/792286",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Spain"
+ },
+ "Uccelli/Averla capirossa - Lanius senator XC808074.m4a": {
+  "autore": "Paolo Zucca",
+  "id": "XC808074",
+  "fonte": "https://xeno-canto.org/808074",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Averla capirossa - Lanius senator XC29475.m4a": {
+  "autore": "Mathias Ritschard",
+  "id": "XC29475",
+  "fonte": "https://xeno-canto.org/29475",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Averla cenerina - Lanius minor XC924569.m4a": {
+  "autore": "Grzegorz Lorek",
+  "id": "XC924569",
+  "fonte": "https://xeno-canto.org/924569",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, begging call, call",
+  "paese": "Hungary"
+ },
+ "Uccelli/Averla cenerina - Lanius minor XC904703.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC904703",
+  "fonte": "https://xeno-canto.org/904703",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Bulgaria"
+ },
+ "Uccelli/Balia dal collare - Ficedula albicollis XC106163.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC106163",
+  "fonte": "https://xeno-canto.org/106163",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Balia dal collare - Ficedula albicollis XC240472.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC240472",
+  "fonte": "https://xeno-canto.org/240472",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Ukraine"
+ },
+ "Uccelli/Ballerina gialla - Motacilla cinerea XC608016.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC608016",
+  "fonte": "https://xeno-canto.org/608016",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Slovakia"
+ },
+ "Uccelli/Ballerina gialla - Motacilla cinerea XC485890.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC485890",
+  "fonte": "https://xeno-canto.org/485890",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, various calls",
+  "paese": "Russian Federation"
+ },
+ "Uccelli/Basettino - Panurus biarmicus XC1134155.m4a": {
+  "autore": "András Schmidt",
+  "id": "XC1134155",
+  "fonte": "https://xeno-canto.org/1134155",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, including \"shreek\" calls",
+  "paese": "Hungary"
+ },
+ "Uccelli/Basettino - Panurus biarmicus XC793096.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC793096",
+  "fonte": "https://xeno-canto.org/793096",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Beccaccia di mare - Haematopus ostralegus XC1074576.m4a": {
+  "autore": "Cureau Hervé",
+  "id": "XC1074576",
+  "fonte": "https://xeno-canto.org/1074576",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Beccaccia di mare - Haematopus ostralegus XC733980.m4a": {
+  "autore": "Hannu Varkki",
+  "id": "XC733980",
+  "fonte": "https://xeno-canto.org/733980",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Finland"
+ },
+ "Uccelli/Beccamoschino - Cisticola juncidis XC29476.m4a": {
+  "autore": "Mathias Ritschard",
+  "id": "XC29476",
+  "fonte": "https://xeno-canto.org/29476",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "flight song",
+  "paese": "Italy"
+ },
+ "Uccelli/Beccamoschino - Cisticola juncidis XC331154.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC331154",
+  "fonte": "https://xeno-canto.org/331154",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Beccapesci - Thalasseus sandvicensis XC1002312.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1002312",
+  "fonte": "https://xeno-canto.org/1002312",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Beccapesci - Thalasseus sandvicensis XC376859.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC376859",
+  "fonte": "https://xeno-canto.org/376859",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, flight call, various calls",
+  "paese": "France"
+ },
+ "Uccelli/Berta maggiore - Calonectris diomedea XC683348.m4a": {
+  "autore": "Giuseppe Speranza",
+  "id": "XC683348",
+  "fonte": "https://xeno-canto.org/683348",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Berta maggiore - Calonectris diomedea XC919307.m4a": {
+  "autore": "Carlo Fracasso",
+  "id": "XC919307",
+  "fonte": "https://xeno-canto.org/919307",
+  "licenza": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tipo": "duet, nocturnal flight call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Berta minore mediterranea - Puffinus yelkouan XC534861.m4a": {
+  "autore": "Biljana",
+  "id": "XC534861",
+  "fonte": "https://xeno-canto.org/534861",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, copulating call",
+  "paese": "Croatia"
+ },
+ "Uccelli/Berta minore mediterranea - Puffinus yelkouan XC375446.m4a": {
+  "autore": "AUDEVARD Aurélien",
+  "id": "XC375446",
+  "fonte": "https://xeno-canto.org/375446",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, calls of adult on the nest, chick present",
+  "paese": "France"
+ },
+ "Uccelli/Bigia grossa - Curruca hortensis XC568720.m4a": {
+  "autore": "Egidio Fulco",
+  "id": "XC568720",
+  "fonte": "https://xeno-canto.org/568720",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Bigia grossa - Curruca hortensis XC906007.m4a": {
+  "autore": "Simone Bocca",
+  "id": "XC906007",
+  "fonte": "https://xeno-canto.org/906007",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Bigia padovana - Curruca nisoria XC1134664.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1134664",
+  "fonte": "https://xeno-canto.org/1134664",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Greece"
+ },
+ "Uccelli/Bigia padovana - Curruca nisoria XC801193.m4a": {
+  "autore": "Bodo Sonnenburg",
+  "id": "XC801193",
+  "fonte": "https://xeno-canto.org/801193",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Germany"
+ },
+ "Uccelli/Bigiarella - Curruca curruca XC815288.m4a": {
+  "autore": "Thomas Bergman",
+  "id": "XC815288",
+  "fonte": "https://xeno-canto.org/815288",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, tuk",
+  "paese": "Sweden"
+ },
+ "Uccelli/Bigiarella - Curruca curruca XC1172399.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1172399",
+  "fonte": "https://xeno-canto.org/1172399",
+  "licenza": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "tipo": "song",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Calandra - Melanocorypha calandra XC510602.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC510602",
+  "fonte": "https://xeno-canto.org/510602",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Calandra - Melanocorypha calandra XC144963.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC144963",
+  "fonte": "https://xeno-canto.org/144963",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Calandrella - Calandrella brachydactyla XC375485.m4a": {
+  "autore": "Egidio Fulco",
+  "id": "XC375485",
+  "fonte": "https://xeno-canto.org/375485",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Calandrella - Calandrella brachydactyla XC394162.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394162",
+  "fonte": "https://xeno-canto.org/394162",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song, song flight",
+  "paese": "Italy"
+ },
+ "Uccelli/Calandro - Anthus campestris XC394151.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394151",
+  "fonte": "https://xeno-canto.org/394151",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Calandro - Anthus campestris XC106942.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC106942",
+  "fonte": "https://xeno-canto.org/106942",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Canapino - Hippolais polyglotta XC1001769.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC1001769",
+  "fonte": "https://xeno-canto.org/1001769",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Canapino - Hippolais polyglotta XC1001771.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC1001771",
+  "fonte": "https://xeno-canto.org/1001771",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cannaiola verdognola - Acrocephalus palustris XC1005744.m4a": {
+  "autore": "Azens",
+  "id": "XC1005744",
+  "fonte": "https://xeno-canto.org/1005744",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Cannaiola verdognola - Acrocephalus palustris XC1162626.m4a": {
+  "autore": "FlackoWeasel",
+  "id": "XC1162626",
+  "fonte": "https://xeno-canto.org/1162626",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "imitation, song",
+  "paese": "Estonia"
+ },
+ "Uccelli/Cannareccione - Acrocephalus arundinaceus XC914697.m4a": {
+  "autore": "Мітла Андрій Володимирович",
+  "id": "XC914697",
+  "fonte": "https://xeno-canto.org/914697",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, imitation, song",
+  "paese": "Ukraine"
+ },
+ "Uccelli/Cannareccione - Acrocephalus arundinaceus XC912692.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC912692",
+  "fonte": "https://xeno-canto.org/912692",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Cappellaccia - Galerida cristata XC1000076.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1000076",
+  "fonte": "https://xeno-canto.org/1000076",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Cappellaccia - Galerida cristata XC314948.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC314948",
+  "fonte": "https://xeno-canto.org/314948",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cicogna bianca - Ciconia ciconia XC878175.m4a": {
+  "autore": "Мітла Андрій Володимирович",
+  "id": "XC878175",
+  "fonte": "https://xeno-canto.org/878175",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call, duet",
+  "paese": "Ukraine"
+ },
+ "Uccelli/Cicogna bianca - Ciconia ciconia XC518938.m4a": {
+  "autore": "Vincent Pourchaire",
+  "id": "XC518938",
+  "fonte": "https://xeno-canto.org/518938",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Cicogna nera - Ciconia nigra XC980027.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC980027",
+  "fonte": "https://xeno-canto.org/980027",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cicogna nera - Ciconia nigra XC998350.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC998350",
+  "fonte": "https://xeno-canto.org/998350",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cigno reale - Cygnus olor XC925704.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC925704",
+  "fonte": "https://xeno-canto.org/925704",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cigno reale - Cygnus olor XC716679.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC716679",
+  "fonte": "https://xeno-canto.org/716679",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "wing flutter",
+  "paese": "Sweden"
+ },
+ "Uccelli/Cincia bigia alpestre - Poecile montanus XC1011010.m4a": {
+  "autore": "Stephan Börnecke",
+  "id": "XC1011010",
+  "fonte": "https://xeno-canto.org/1011010",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Germany"
+ },
+ "Uccelli/Cincia bigia alpestre - Poecile montanus XC740237.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC740237",
+  "fonte": "https://xeno-canto.org/740237",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Cincia dal ciuffo - Lophophanes cristatus XC827925.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC827925",
+  "fonte": "https://xeno-canto.org/827925",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Cincia dal ciuffo - Lophophanes cristatus XC577717.m4a": {
+  "autore": "Thomas Bergman",
+  "id": "XC577717",
+  "fonte": "https://xeno-canto.org/577717",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Ciuffolotto - Pyrrhula pyrrhula XC113712.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC113712",
+  "fonte": "https://xeno-canto.org/113712",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call, song",
+  "paese": "Poland"
+ },
+ "Uccelli/Ciuffolotto - Pyrrhula pyrrhula XC1077468.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1077468",
+  "fonte": "https://xeno-canto.org/1077468",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Civetta capogrosso - Aegolius funereus XC1145038.m4a": {
+  "autore": "Johan Lundgren",
+  "id": "XC1145038",
+  "fonte": "https://xeno-canto.org/1145038",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Civetta capogrosso - Aegolius funereus XC697553.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC697553",
+  "fonte": "https://xeno-canto.org/697553",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Poland"
+ },
+ "Uccelli/Civetta nana - Glaucidium passerinum XC687364.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC687364",
+  "fonte": "https://xeno-canto.org/687364",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Civetta nana - Glaucidium passerinum XC687366.m4a": {
+  "autore": "Sergio Mazzotti",
+  "id": "XC687366",
+  "fonte": "https://xeno-canto.org/687366",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirosso - Phoenicurus phoenicurus XC1101917.m4a": {
+  "autore": "Luca Baghino",
+  "id": "XC1101917",
+  "fonte": "https://xeno-canto.org/1101917",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirosso - Phoenicurus phoenicurus XC990251.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC990251",
+  "fonte": "https://xeno-canto.org/990251",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "imitation, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirossone - Monticola saxatilis XC296003.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296003",
+  "fonte": "https://xeno-canto.org/296003",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Codirossone - Monticola saxatilis XC296004.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296004",
+  "fonte": "https://xeno-canto.org/296004",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Colombella - Columba oenas XC188267.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC188267",
+  "fonte": "https://xeno-canto.org/188267",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Poland"
+ },
+ "Uccelli/Colombella - Columba oenas XC168096.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC168096",
+  "fonte": "https://xeno-canto.org/168096",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "song",
+  "paese": "Poland"
+ },
+ "Uccelli/Cuculo dal ciuffo - Clamator glandarius XC534285.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC534285",
+  "fonte": "https://xeno-canto.org/534285",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cuculo dal ciuffo - Clamator glandarius XC296024.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296024",
+  "fonte": "https://xeno-canto.org/296024",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Cutrettola - Motacilla flava XC913256.m4a": {
+  "autore": "Martin Billard",
+  "id": "XC913256",
+  "fonte": "https://xeno-canto.org/913256",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "France"
+ },
+ "Uccelli/Cutrettola - Motacilla flava XC669705.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC669705",
+  "fonte": "https://xeno-canto.org/669705",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Croatia"
+ },
+ "Uccelli/Fagiano di monte - Lyrurus tetrix XC743383.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC743383",
+  "fonte": "https://xeno-canto.org/743383",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Fagiano di monte - Lyrurus tetrix XC637684.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC637684",
+  "fonte": "https://xeno-canto.org/637684",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Poland"
+ },
+ "Uccelli/Falco cuculo - Falco vespertinus XC1030390.m4a": {
+  "autore": "Frank Lambert",
+  "id": "XC1030390",
+  "fonte": "https://xeno-canto.org/1030390",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Kazakhstan"
+ },
+ "Uccelli/Falco cuculo - Falco vespertinus XC770197.m4a": {
+  "autore": "Michel Veldt",
+  "id": "XC770197",
+  "fonte": "https://xeno-canto.org/770197",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, call",
+  "paese": "Hungary"
+ },
+ "Uccelli/Falco della regina - Falco eleonorae XC854571.m4a": {
+  "autore": "Wim Jacobs",
+  "id": "XC854571",
+  "fonte": "https://xeno-canto.org/854571",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Falco della regina - Falco eleonorae XC893155.m4a": {
+  "autore": "Alain Malengreau",
+  "id": "XC893155",
+  "fonte": "https://xeno-canto.org/893155",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Falco pescatore - Pandion haliaetus XC572167.m4a": {
+  "autore": "Simon Elliott",
+  "id": "XC572167",
+  "fonte": "https://xeno-canto.org/572167",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Falco pescatore - Pandion haliaetus XC996743.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC996743",
+  "fonte": "https://xeno-canto.org/996743",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Fenicottero rosa - Phoenicopterus roseus XC696565.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC696565",
+  "fonte": "https://xeno-canto.org/696565",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fenicottero rosa - Phoenicopterus roseus XC412013.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC412013",
+  "fonte": "https://xeno-canto.org/412013",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Forapaglie - Acrocephalus schoenobaenus XC997072.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC997072",
+  "fonte": "https://xeno-canto.org/997072",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Forapaglie - Acrocephalus schoenobaenus XC1094855.m4a": {
+  "autore": "Olivier SWIFT",
+  "id": "XC1094855",
+  "fonte": "https://xeno-canto.org/1094855",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Forapaglie castagnolo - Acrocephalus melanopogon XC473932.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC473932",
+  "fonte": "https://xeno-canto.org/473932",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Forapaglie castagnolo - Acrocephalus melanopogon XC762211.m4a": {
+  "autore": "Paul Bourdin",
+  "id": "XC762211",
+  "fonte": "https://xeno-canto.org/762211",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fringuello alpino - Montifringilla nivalis XC375531.m4a": {
+  "autore": "Dimitri",
+  "id": "XC375531",
+  "fonte": "https://xeno-canto.org/375531",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Fringuello alpino - Montifringilla nivalis XC355453.m4a": {
+  "autore": "maudoc",
+  "id": "XC355453",
+  "fonte": "https://xeno-canto.org/355453",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano corallino - Ichthyaetus melanocephalus XC997790.m4a": {
+  "autore": "Paul Kelly",
+  "id": "XC997790",
+  "fonte": "https://xeno-canto.org/997790",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Ireland"
+ },
+ "Uccelli/Gabbiano corallino - Ichthyaetus melanocephalus XC800837.m4a": {
+  "autore": "Pascal Christe",
+  "id": "XC800837",
+  "fonte": "https://xeno-canto.org/800837",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "song",
+  "paese": "Switzerland"
+ },
+ "Uccelli/Gabbiano roseo - Chroicocephalus genei XC993068.m4a": {
+  "autore": "Maurizio Sighele (maudoc)",
+  "id": "XC993068",
+  "fonte": "https://xeno-canto.org/993068",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gabbiano roseo - Chroicocephalus genei XC370224.m4a": {
+  "autore": "Jerome Fischer",
+  "id": "XC370224",
+  "fonte": "https://xeno-canto.org/370224",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gallinella prataiola - Tetrax tetrax XC998454.m4a": {
+  "autore": "Christian Kerihuel",
+  "id": "XC998454",
+  "fonte": "https://xeno-canto.org/998454",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Gallinella prataiola - Tetrax tetrax XC856083.m4a": {
+  "autore": "Thierry THOMAS",
+  "id": "XC856083",
+  "fonte": "https://xeno-canto.org/856083",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Gracchio alpino - Pyrrhocorax graculus XC406449.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC406449",
+  "fonte": "https://xeno-canto.org/406449",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Gracchio alpino - Pyrrhocorax graculus XC496675.m4a": {
+  "autore": "Marie-Lan Taÿ Pamart",
+  "id": "XC496675",
+  "fonte": "https://xeno-canto.org/496675",
+  "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Grillaio - Falco naumanni XC331092.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC331092",
+  "fonte": "https://xeno-canto.org/331092",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Grillaio - Falco naumanni XC813394.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC813394",
+  "fonte": "https://xeno-canto.org/813394",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Kazakhstan"
+ },
+ "Uccelli/Gufo reale - Bubo bubo XC366025.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366025",
+  "fonte": "https://xeno-canto.org/366025",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Gufo reale - Bubo bubo XC366026.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366026",
+  "fonte": "https://xeno-canto.org/366026",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Ibis sacro - Threskiornis aethiopicus XC309388.m4a": {
+  "autore": "Lynette Rudman",
+  "id": "XC309388",
+  "fonte": "https://xeno-canto.org/309388",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "South Africa"
+ },
+ "Uccelli/Ibis sacro - Threskiornis aethiopicus XC651807.m4a": {
+  "autore": "Nature sounds by Simply Birding",
+  "id": "XC651807",
+  "fonte": "https://xeno-canto.org/651807",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "South Africa"
+ },
+ "Uccelli/Luì bianco - Phylloscopus bonelli XC1034502.m4a": {
+  "autore": "Luca Fabbriccini",
+  "id": "XC1034502",
+  "fonte": "https://xeno-canto.org/1034502",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Luì bianco - Phylloscopus bonelli XC910458.m4a": {
+  "autore": "Marco Preziosi",
+  "id": "XC910458",
+  "fonte": "https://xeno-canto.org/910458",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Magnanina - Curruca undata XC76865.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC76865",
+  "fonte": "https://xeno-canto.org/76865",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Magnanina - Curruca undata XC345518.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC345518",
+  "fonte": "https://xeno-canto.org/345518",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Magnanina sarda - Curruca sarda XC241591.m4a": {
+  "autore": "Dušan M. Brinkhuizen",
+  "id": "XC241591",
+  "fonte": "https://xeno-canto.org/241591",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Magnanina sarda - Curruca sarda XC62593.m4a": {
+  "autore": "Simone Balbo",
+  "id": "XC62593",
+  "fonte": "https://xeno-canto.org/62593",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Marangone dal ciuffo - Gulosus aristotelis XC891737.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC891737",
+  "fonte": "https://xeno-canto.org/891737",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "France"
+ },
+ "Uccelli/Marangone dal ciuffo - Gulosus aristotelis XC726141.m4a": {
+  "autore": "Tristan Guillebot de Nerville",
+  "id": "XC726141",
+  "fonte": "https://xeno-canto.org/726141",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "France"
+ },
+ "Uccelli/Marangone minore - Microcarbo pygmaeus XC746241.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC746241",
+  "fonte": "https://xeno-canto.org/746241",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, hatchling or nestling",
+  "paese": "Italy"
+ },
+ "Uccelli/Marangone minore - Microcarbo pygmaeus XC296076.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296076",
+  "fonte": "https://xeno-canto.org/296076",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "begging call",
+  "paese": "Romania"
+ },
+ "Uccelli/Martin pescatore - Alcedo atthis XC1023418.m4a": {
+  "autore": "GIRARD",
+  "id": "XC1023418",
+  "fonte": "https://xeno-canto.org/1023418",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Martin pescatore - Alcedo atthis XC785261.m4a": {
+  "autore": "Teet Sirotkin",
+  "id": "XC785261",
+  "fonte": "https://xeno-canto.org/785261",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Marzaiola - Spatula querquedula XC130264.m4a": {
+  "autore": "maudoc",
+  "id": "XC130264",
+  "fonte": "https://xeno-canto.org/130264",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Marzaiola - Spatula querquedula XC76868.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC76868",
+  "fonte": "https://xeno-canto.org/76868",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Merlo acquaiolo - Cinclus cinclus XC1054698.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1054698",
+  "fonte": "https://xeno-canto.org/1054698",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, call",
+  "paese": "Italy"
+ },
+ "Uccelli/Merlo acquaiolo - Cinclus cinclus XC1054696.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1054696",
+  "fonte": "https://xeno-canto.org/1054696",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Merlo dal collare - Turdus torquatus XC296078.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296078",
+  "fonte": "https://xeno-canto.org/296078",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Merlo dal collare - Turdus torquatus XC133440.m4a": {
+  "autore": "Roberto Lerco",
+  "id": "XC133440",
+  "fonte": "https://xeno-canto.org/133440",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Migliarino di palude - Emberiza schoeniclus XC1180808.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1180808",
+  "fonte": "https://xeno-canto.org/1180808",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Migliarino di palude - Emberiza schoeniclus XC1168758.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1168758",
+  "fonte": "https://xeno-canto.org/1168758",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Finland"
+ },
+ "Uccelli/Mignattaio - Plegadis falcinellus XC744145.m4a": {
+  "autore": "brickegickel",
+  "id": "XC744145",
+  "fonte": "https://xeno-canto.org/744145",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Mignattaio - Plegadis falcinellus XC749207.m4a": {
+  "autore": "Irish Wildlife Sounds",
+  "id": "XC749207",
+  "fonte": "https://xeno-canto.org/749207",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Ireland"
+ },
+ "Uccelli/Mignattino - Chlidonias niger XC661256.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC661256",
+  "fonte": "https://xeno-canto.org/661256",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Mignattino - Chlidonias niger XC832934.m4a": {
+  "autore": "Keith Corliss",
+  "id": "XC832934",
+  "fonte": "https://xeno-canto.org/832934",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "United States"
+ },
+ "Uccelli/Mignattino alibianche - Chlidonias leucopterus XC113571.m4a": {
+  "autore": "Frank Lambert",
+  "id": "XC113571",
+  "fonte": "https://xeno-canto.org/113571",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, flight call",
+  "paese": "China"
+ },
+ "Uccelli/Mignattino alibianche - Chlidonias leucopterus XC718258.m4a": {
+  "autore": "Bo Shunqi",
+  "id": "XC718258",
+  "fonte": "https://xeno-canto.org/718258",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "China"
+ },
+ "Uccelli/Mignattino piombato - Chlidonias hybrida XC1156405.m4a": {
+  "autore": "SWIFT Olivier",
+  "id": "XC1156405",
+  "fonte": "https://xeno-canto.org/1156405",
+  "licenza": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Mignattino piombato - Chlidonias hybrida XC1166688.m4a": {
+  "autore": "Esperanza Poveda",
+  "id": "XC1166688",
+  "fonte": "https://xeno-canto.org/1166688",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Spain"
+ },
+ "Uccelli/Monachella - Oenanthe hispanica XC1145075.m4a": {
+  "autore": "Xavier Riera",
+  "id": "XC1145075",
+  "fonte": "https://xeno-canto.org/1145075",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Spain"
+ },
+ "Uccelli/Monachella - Oenanthe hispanica XC379623.m4a": {
+  "autore": "Dries Van de Loock",
+  "id": "XC379623",
+  "fonte": "https://xeno-canto.org/379623",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Spain"
+ },
+ "Uccelli/Oca egiziana - Alopochen aegyptiaca XC857424.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC857424",
+  "fonte": "https://xeno-canto.org/857424",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Oca egiziana - Alopochen aegyptiaca XC993772.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC993772",
+  "fonte": "https://xeno-canto.org/993772",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Organetto - Acanthis flammea XC1168516.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1168516",
+  "fonte": "https://xeno-canto.org/1168516",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, song",
+  "paese": "Finland"
+ },
+ "Uccelli/Organetto - Acanthis flammea XC1168716.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1168716",
+  "fonte": "https://xeno-canto.org/1168716",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Finland"
+ },
+ "Uccelli/Ortolano - Emberiza hortulana XC245972.m4a": {
+  "autore": "maudoc",
+  "id": "XC245972",
+  "fonte": "https://xeno-canto.org/245972",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Ortolano - Emberiza hortulana XC765629.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC765629",
+  "fonte": "https://xeno-canto.org/765629",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Mongolia"
+ },
+ "Uccelli/Passera europea - Passer domesticus XC1068482.m4a": {
+  "autore": "András Schmidt",
+  "id": "XC1068482",
+  "fonte": "https://xeno-canto.org/1068482",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Hungary"
+ },
+ "Uccelli/Passera europea - Passer domesticus XC996905.m4a": {
+  "autore": "Johannes Worona",
+  "id": "XC996905",
+  "fonte": "https://xeno-canto.org/996905",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, call",
+  "paese": "Germany"
+ },
+ "Uccelli/Passera lagia - Petronia petronia XC581213.m4a": {
+  "autore": "Gloria Ramello",
+  "id": "XC581213",
+  "fonte": "https://xeno-canto.org/581213",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera lagia - Petronia petronia XC585092.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC585092",
+  "fonte": "https://xeno-canto.org/585092",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera sarda - Passer hispaniolensis XC854562.m4a": {
+  "autore": "Wim Jacobs",
+  "id": "XC854562",
+  "fonte": "https://xeno-canto.org/854562",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Passera sarda - Passer hispaniolensis XC998577.m4a": {
+  "autore": "Christian Kerihuel",
+  "id": "XC998577",
+  "fonte": "https://xeno-canto.org/998577",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Passero solitario - Monticola solitarius XC982383.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC982383",
+  "fonte": "https://xeno-canto.org/982383",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Passero solitario - Monticola solitarius XC265241.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC265241",
+  "fonte": "https://xeno-canto.org/265241",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Pendolino europeo - Remiz pendulinus XC838218.m4a": {
+  "autore": "cyclopithecus",
+  "id": "XC838218",
+  "fonte": "https://xeno-canto.org/838218",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pendolino europeo - Remiz pendulinus XC760786.m4a": {
+  "autore": "Paul Bourdin",
+  "id": "XC760786",
+  "fonte": "https://xeno-canto.org/760786",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pernice bianca - Lagopus muta XC406103.m4a": {
+  "autore": "Patrik Åberg",
+  "id": "XC406103",
+  "fonte": "https://xeno-canto.org/406103",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "United States"
+ },
+ "Uccelli/Pernice bianca - Lagopus muta XC420429.m4a": {
+  "autore": "Stein Ø. Nilsen",
+  "id": "XC420429",
+  "fonte": "https://xeno-canto.org/420429",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Norway"
+ },
+ "Uccelli/Pernice di mare - Glareola pratincola XC379455.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC379455",
+  "fonte": "https://xeno-canto.org/379455",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, trill",
+  "paese": "France"
+ },
+ "Uccelli/Pernice di mare - Glareola pratincola XC379448.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC379448",
+  "fonte": "https://xeno-canto.org/379448",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, various calls from birds in flight",
+  "paese": "France"
+ },
+ "Uccelli/Pernice rossa - Alectoris rufa XC265247.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC265247",
+  "fonte": "https://xeno-canto.org/265247",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pernice rossa - Alectoris rufa XC375090.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC375090",
+  "fonte": "https://xeno-canto.org/375090",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pernice sarda - Alectoris barbara XC1097926.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1097926",
+  "fonte": "https://xeno-canto.org/1097926",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Morocco"
+ },
+ "Uccelli/Pernice sarda - Alectoris barbara XC1045529.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1045529",
+  "fonte": "https://xeno-canto.org/1045529",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song, displaying",
+  "paese": "Spain"
+ },
+ "Uccelli/Pettazzurro - Luscinia svecica XC994516.m4a": {
+  "autore": "João Tomás",
+  "id": "XC994516",
+  "fonte": "https://xeno-canto.org/994516",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Spain"
+ },
+ "Uccelli/Pettazzurro - Luscinia svecica XC1092705.m4a": {
+  "autore": "Niels Kristian Bech Jensen",
+  "id": "XC1092705",
+  "fonte": "https://xeno-canto.org/1092705",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Denmark"
+ },
+ "Uccelli/Pettegola - Tringa totanus XC1080471.m4a": {
+  "autore": "Marc Anderson",
+  "id": "XC1080471",
+  "fonte": "https://xeno-canto.org/1080471",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Pettegola - Tringa totanus XC1101004.m4a": {
+  "autore": "Ulf Elman",
+  "id": "XC1101004",
+  "fonte": "https://xeno-canto.org/1101004",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call, song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Picchio dorsobianco - Dendrocopos leucotos XC422054.m4a": {
+  "autore": "Romuald Mikusek",
+  "id": "XC422054",
+  "fonte": "https://xeno-canto.org/422054",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "drumming",
+  "paese": "Poland"
+ },
+ "Uccelli/Picchio dorsobianco - Dendrocopos leucotos XC719599.m4a": {
+  "autore": "Uku Paal",
+  "id": "XC719599",
+  "fonte": "https://xeno-canto.org/719599",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Estonia"
+ },
+ "Uccelli/Picchio rosso mezzano - Dendrocoptes medius XC906074.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC906074",
+  "fonte": "https://xeno-canto.org/906074",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Picchio rosso mezzano - Dendrocoptes medius XC915904.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC915904",
+  "fonte": "https://xeno-canto.org/915904",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pittima reale - Limosa limosa XC296225.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC296225",
+  "fonte": "https://xeno-canto.org/296225",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Pittima reale - Limosa limosa XC561282.m4a": {
+  "autore": "Krzysztof Deoniziak",
+  "id": "XC561282",
+  "fonte": "https://xeno-canto.org/561282",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "flight call",
+  "paese": "Poland"
+ },
+ "Uccelli/Piviere tortolino - Eudromias morinellus XC825006.m4a": {
+  "autore": "florent yvert",
+  "id": "XC825006",
+  "fonte": "https://xeno-canto.org/825006",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "France"
+ },
+ "Uccelli/Piviere tortolino - Eudromias morinellus XC107053.m4a": {
+  "autore": "Patrik Åberg",
+  "id": "XC107053",
+  "fonte": "https://xeno-canto.org/107053",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "alarm call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Pollo sultano comune - Porphyrio porphyrio XC905465.m4a": {
+  "autore": "Thierry THOMAS",
+  "id": "XC905465",
+  "fonte": "https://xeno-canto.org/905465",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, nocturnal flight call",
+  "paese": "France"
+ },
+ "Uccelli/Pollo sultano comune - Porphyrio porphyrio XC995569.m4a": {
+  "autore": "Thierry THOMAS",
+  "id": "XC995569",
+  "fonte": "https://xeno-canto.org/995569",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call, nocturnal flight call",
+  "paese": "France"
+ },
+ "Uccelli/Rampichino alpestre - Certhia familiaris XC320305.m4a": {
+  "autore": "Egidio Fulco",
+  "id": "XC320305",
+  "fonte": "https://xeno-canto.org/320305",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Rampichino alpestre - Certhia familiaris XC307212.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC307212",
+  "fonte": "https://xeno-canto.org/307212",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Re di quaglie - Crex crex XC564071.m4a": {
+  "autore": "Kalle Brinell",
+  "id": "XC564071",
+  "fonte": "https://xeno-canto.org/564071",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Re di quaglie - Crex crex XC1148571.m4a": {
+  "autore": "Niclas Backstrom",
+  "id": "XC1148571",
+  "fonte": "https://xeno-canto.org/1148571",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Rondine montana - Ptyonoprogne rupestris XC467912.m4a": {
+  "autore": "Dimitri",
+  "id": "XC467912",
+  "fonte": "https://xeno-canto.org/467912",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondine montana - Ptyonoprogne rupestris XC992869.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC992869",
+  "fonte": "https://xeno-canto.org/992869",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call, nocturnal flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondine rossiccia - Cecropis daurica XC145577.m4a": {
+  "autore": "Simone Todisco",
+  "id": "XC145577",
+  "fonte": "https://xeno-canto.org/145577",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondine rossiccia - Cecropis daurica XC875462.m4a": {
+  "autore": "Maurizio Sighele (maudoc)",
+  "id": "XC875462",
+  "fonte": "https://xeno-canto.org/875462",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone maggiore - Tachymarptis melba XC910225.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC910225",
+  "fonte": "https://xeno-canto.org/910225",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "alarm call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone maggiore - Tachymarptis melba XC841588.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC841588",
+  "fonte": "https://xeno-canto.org/841588",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "nocturnal flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone pallido - Apus pallidus XC1177744.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC1177744",
+  "fonte": "https://xeno-canto.org/1177744",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Rondone pallido - Apus pallidus XC695536.m4a": {
+  "autore": "Gianluca Congi",
+  "id": "XC695536",
+  "fonte": "https://xeno-canto.org/695536",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Salciaiola - Locustella luscinioides XC74608.m4a": {
+  "autore": "Simone balbo",
+  "id": "XC74608",
+  "fonte": "https://xeno-canto.org/74608",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Salciaiola - Locustella luscinioides XC570146.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC570146",
+  "fonte": "https://xeno-canto.org/570146",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "France"
+ },
+ "Uccelli/Schiribilla eurasiatica - Zapornia parva XC801142.m4a": {
+  "autore": "Domagoj Tomičić",
+  "id": "XC801142",
+  "fonte": "https://xeno-canto.org/801142",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Croatia"
+ },
+ "Uccelli/Schiribilla eurasiatica - Zapornia parva XC1002339.m4a": {
+  "autore": "Lars Edenius",
+  "id": "XC1002339",
+  "fonte": "https://xeno-canto.org/1002339",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Sweden"
+ },
+ "Uccelli/Sgarza ciuffetto - Ardeola ralloides XC67344.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC67344",
+  "fonte": "https://xeno-canto.org/67344",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sgarza ciuffetto - Ardeola ralloides XC800191.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC800191",
+  "fonte": "https://xeno-canto.org/800191",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "flight call",
+  "paese": "France"
+ },
+ "Uccelli/Sordone - Prunella collaris XC35180.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC35180",
+  "fonte": "https://xeno-canto.org/35180",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sordone - Prunella collaris XC138590.m4a": {
+  "autore": "Marcin Sołowiej",
+  "id": "XC138590",
+  "fonte": "https://xeno-canto.org/138590",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "tipo": "call, song",
+  "paese": "Georgia"
+ },
+ "Uccelli/Sterna maggiore - Hydroprogne caspia XC820889.m4a": {
+  "autore": "Ulf Larsson",
+  "id": "XC820889",
+  "fonte": "https://xeno-canto.org/820889",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call, flight call",
+  "paese": "Sweden"
+ },
+ "Uccelli/Sterna maggiore - Hydroprogne caspia XC1181911.m4a": {
+  "autore": "Clément Bruneau",
+  "id": "XC1181911",
+  "fonte": "https://xeno-canto.org/1181911",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song, subsong",
+  "paese": "France"
+ },
+ "Uccelli/Sterna zampenere - Gelochelidon nilotica XC1000182.m4a": {
+  "autore": "Christian Kerihuel",
+  "id": "XC1000182",
+  "fonte": "https://xeno-canto.org/1000182",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterna zampenere - Gelochelidon nilotica XC470722.m4a": {
+  "autore": "Hans Matheve",
+  "id": "XC470722",
+  "fonte": "https://xeno-canto.org/470722",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzola della Sardegna - Curruca conspicillata XC320304.m4a": {
+  "autore": "Egidio Fulco",
+  "id": "XC320304",
+  "fonte": "https://xeno-canto.org/320304",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzola della Sardegna - Curruca conspicillata XC724481.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC724481",
+  "fonte": "https://xeno-canto.org/724481",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzolina - Curruca cantillans XC394237.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC394237",
+  "fonte": "https://xeno-canto.org/394237",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzolina - Curruca cantillans XC366093.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC366093",
+  "fonte": "https://xeno-canto.org/366093",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzolina di Moltoni - Curruca subalpina XC370639.m4a": {
+  "autore": "Jerome Fischer",
+  "id": "XC370639",
+  "fonte": "https://xeno-canto.org/370639",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sterpazzolina di Moltoni - Curruca subalpina XC265246.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC265246",
+  "fonte": "https://xeno-canto.org/265246",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "Italy"
+ },
+ "Uccelli/Storno nero - Sturnus unicolor XC989834.m4a": {
+  "autore": "Filippo Ceccolini",
+  "id": "XC989834",
+  "fonte": "https://xeno-canto.org/989834",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Storno nero - Sturnus unicolor XC1092282.m4a": {
+  "autore": "Sven Normant",
+  "id": "XC1092282",
+  "fonte": "https://xeno-canto.org/1092282",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Spain"
+ },
+ "Uccelli/Storno roseo - Pastor roseus XC652558.m4a": {
+  "autore": "Luca Forneris",
+  "id": "XC652558",
+  "fonte": "https://xeno-canto.org/652558",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Storno roseo - Pastor roseus XC652557.m4a": {
+  "autore": "Luca Forneris",
+  "id": "XC652557",
+  "fonte": "https://xeno-canto.org/652557",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Sula bassana - Morus bassanus XC929899.m4a": {
+  "autore": "Arjun Dutta",
+  "id": "XC929899",
+  "fonte": "https://xeno-canto.org/929899",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Sula bassana - Morus bassanus XC929260.m4a": {
+  "autore": "Denis Provencher",
+  "id": "XC929260",
+  "fonte": "https://xeno-canto.org/929260",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "begging call",
+  "paese": "Canada"
+ },
+ "Uccelli/Tortora comune - Streptopelia turtur XC809090.m4a": {
+  "autore": "Francesco Barberini",
+  "id": "XC809090",
+  "fonte": "https://xeno-canto.org/809090",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Tortora comune - Streptopelia turtur XC1007826.m4a": {
+  "autore": "Francesco Sottile",
+  "id": "XC1007826",
+  "fonte": "https://xeno-canto.org/1007826",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Italy"
+ },
+ "Uccelli/Uccello delle tempeste europeo - Hydrobates pelagicus XC1019292.m4a": {
+  "autore": "David Boyle",
+  "id": "XC1019292",
+  "fonte": "https://xeno-canto.org/1019292",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, song",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Uccello delle tempeste europeo - Hydrobates pelagicus XC565431.m4a": {
+  "autore": "Rinse van der Vliet",
+  "id": "XC565431",
+  "fonte": "https://xeno-canto.org/565431",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Iceland"
+ },
+ "Uccelli/Usignolo di fiume - Cettia cetti XC1175341.m4a": {
+  "autore": "David Darrell-Lambert",
+  "id": "XC1175341",
+  "fonte": "https://xeno-canto.org/1175341",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "United Kingdom"
+ },
+ "Uccelli/Usignolo di fiume - Cettia cetti XC1195071.m4a": {
+  "autore": "Walter Wallner",
+  "id": "XC1195071",
+  "fonte": "https://xeno-canto.org/1195071",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Greece"
+ },
+ "Uccelli/Venturone alpino - Carduelis citrinella XC619324.m4a": {
+  "autore": "Luca Forneris",
+  "id": "XC619324",
+  "fonte": "https://xeno-canto.org/619324",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call, flight call",
+  "paese": "Italy"
+ },
+ "Uccelli/Venturone alpino - Carduelis citrinella XC1045084.m4a": {
+  "autore": "Cédric PEIGNOT",
+  "id": "XC1045084",
+  "fonte": "https://xeno-canto.org/1045084",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "France"
+ },
+ "Uccelli/Venturone corso - Carduelis corsicana XC470702.m4a": {
+  "autore": "Hans Matheve",
+  "id": "XC470702",
+  "fonte": "https://xeno-canto.org/470702",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Venturone corso - Carduelis corsicana XC306867.m4a": {
+  "autore": "Michele Viganò",
+  "id": "XC306867",
+  "fonte": "https://xeno-canto.org/306867",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "call",
+  "paese": "Italy"
+ },
+ "Uccelli/Volpoca - Tadorna tadorna XC40197.m4a": {
+  "autore": "Marco Dragonetti",
+  "id": "XC40197",
+  "fonte": "https://xeno-canto.org/40197",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call, courtship calls from duck and drake",
+  "paese": "Italy"
+ },
+ "Uccelli/Volpoca - Tadorna tadorna XC101007.m4a": {
+  "autore": "Jarek Matusiak",
+  "id": "XC101007",
+  "fonte": "https://xeno-canto.org/101007",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+  "tipo": "call",
+  "paese": "Estonia"
+ },
+ "Uccelli/Zigolo muciatto - Emberiza cia XC1097881.m4a": {
+  "autore": "Stanislas Wroza",
+  "id": "XC1097881",
+  "fonte": "https://xeno-canto.org/1097881",
+  "licenza": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "tipo": "song",
+  "paese": "Morocco"
+ },
+ "Uccelli/Zigolo muciatto - Emberiza cia XC1030556.m4a": {
+  "autore": "Peter Boesman",
+  "id": "XC1030556",
+  "fonte": "https://xeno-canto.org/1030556",
+  "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "tipo": "song",
+  "paese": "India"
+ }
+}
