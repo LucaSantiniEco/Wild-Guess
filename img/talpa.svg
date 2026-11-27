@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#cfe7f3"/>
+  <rect y="96" width="200" height="104" fill="#7a5638"/>
+  <rect y="90" width="200" height="10" fill="#79b65b"/>
+  <path d="M10 92 l3 -8 l3 8 M40 92 l3 -10 l3 10 M168 92 l3 -9 l3 9 M186 92 l3 -7 l3 7" stroke="#4f8f3a" stroke-width="2" fill="none"/>
+  <circle cx="26" cy="140" r="5" fill="#5e412a"/><circle cx="176" cy="170" r="7" fill="#5e412a"/><circle cx="150" cy="122" r="4" fill="#5e412a"/><circle cx="40" cy="182" r="6" fill="#5e412a"/>
+  <path d="M164 150 q6 -4 12 0 q6 4 12 0" fill="none" stroke="#e7a0a8" stroke-width="3" stroke-linecap="round"/>
+  <!-- cumulo di terra -->
+  <path d="M40 120 q60 -64 120 0z" fill="#8f6646"/>
+  <circle cx="64" cy="104" r="3" fill="#6b4a30"/><circle cx="132" cy="102" r="3" fill="#6b4a30"/><circle cx="100" cy="84" r="2.5" fill="#6b4a30"/>
+  <!-- talpa che spunta -->
+  <path d="M66 120 q-2 -54 34 -58 q36 4 34 58z" fill="#3c3a44"/>
+  <path d="M78 96 q22 -10 44 0" fill="none" stroke="#4d4b57" stroke-width="3"/>
+  <!-- manone rosa -->
+  <ellipse cx="66" cy="114" rx="14" ry="9" fill="#f3a8b4" transform="rotate(-20 66 114)"/>
+  <ellipse cx="134" cy="114" rx="14" ry="9" fill="#f3a8b4" transform="rotate(20 134 114)"/>
+  <path d="M54 110 l-6 -2 M56 116 l-7 1 M60 121 l-5 4 M146 110 l6 -2 M144 116 l7 1 M140 121 l5 4" stroke="#f3a8b4" stroke-width="3" stroke-linecap="round"/>
+  <!-- occhialoni spessi -->
+  <circle cx="88" cy="80" r="11" fill="#dbeef8" stroke="#1b1b1b" stroke-width="4"/>
+  <circle cx="112" cy="80" r="11" fill="#dbeef8" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M99 80 h2" stroke="#1b1b1b" stroke-width="4"/>
+  <circle cx="88" cy="80" r="7" fill="none" stroke="#a9cde0" stroke-width="1.5"/><circle cx="112" cy="80" r="7" fill="none" stroke="#a9cde0" stroke-width="1.5"/>
+  <circle cx="89" cy="81" r="1.4" fill="#1b1b1b"/><circle cx="111" cy="81" r="1.4" fill="#1b1b1b"/>
+  <path d="M82 74 l4 -3 M106 74 l4 -3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- nasino rosa -->
+  <ellipse cx="100" cy="98" rx="7" ry="5" fill="#f08a9c"/>
+  <circle cx="98" cy="98" r="1" fill="#b4505f"/><circle cx="102" cy="98" r="1" fill="#b4505f"/>
+  <path d="M88 98 l-12 -2 M88 101 l-12 2 M112 98 l12 -2 M112 101 l12 2" stroke="#8a8794" stroke-width="1.2"/>
+  <path d="M95 106 q5 3 10 0" fill="none" stroke="#1b1b1b" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

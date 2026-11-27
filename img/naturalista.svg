@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#dcefd3"/>
+  <circle cx="40" cy="38" r="16" fill="#fff6c8"/>
+  <rect y="146" width="200" height="54" fill="#9fcb8c"/>
+  <path d="M18 156 l4 -11 l3 11 M28 158 l3 -8 l3 8 M168 166 l4 -12 l3 12 M178 164 l3 -8 l3 8" stroke="#5c9a49" stroke-width="2" fill="none"/>
+  <circle cx="34" cy="174" r="4" fill="#f4a3b5"/><circle cx="34" cy="174" r="1.5" fill="#fff"/>
+  <circle cx="160" cy="182" r="4" fill="#f7d65a"/><circle cx="160" cy="182" r="1.5" fill="#fff"/>
+  <!-- farfalla che scappa -->
+  <g transform="translate(140 30) rotate(-15)">
+    <ellipse cx="-6" cy="0" rx="7" ry="5" fill="#f08a24"/><ellipse cx="6" cy="0" rx="7" ry="5" fill="#f08a24"/>
+    <ellipse cx="-5" cy="7" rx="4" ry="3" fill="#d9651a"/><ellipse cx="5" cy="7" rx="4" ry="3" fill="#d9651a"/>
+    <rect x="-1" y="-5" width="2" height="15" rx="1" fill="#3a2a1a"/>
+  </g>
+  <!-- retino -->
+  <line x1="130" y1="122" x2="158" y2="72" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M152 62 Q166 98 182 64" fill="#ffffff" fill-opacity=".75" stroke="#cfcfcf" stroke-width="1"/>
+  <ellipse cx="167" cy="58" rx="16" ry="9" transform="rotate(-20 167 58)" fill="none" stroke="#555" stroke-width="2.5"/>
+  <!-- gambe e scarponcini -->
+  <rect x="82" y="148" width="10" height="26" fill="#f1c27d"/><rect x="100" y="148" width="10" height="26" fill="#f1c27d"/>
+  <rect x="81" y="166" width="12" height="6" fill="#fff"/><rect x="99" y="166" width="12" height="6" fill="#fff"/>
+  <path d="M78 172 h17 v8 h-21 q0 -8 4 -8z M97 172 h17 q4 0 4 8 h-21z" fill="#6b4226"/>
+  <!-- pantaloncini -->
+  <path d="M76 132 h40 l2 20 h-19 l-3 -8 l-3 8 h-19z" fill="#b9a16b"/>
+  <!-- braccia -->
+  <path d="M116 100 L132 120" stroke="#3f8f4f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="132" cy="122" r="5.5" fill="#f1c27d"/>
+  <path d="M76 100 L62 118" stroke="#3f8f4f" stroke-width="10" stroke-linecap="round"/>
+  <!-- taccuino -->
+  <g transform="rotate(-12 56 122)">
+    <rect x="44" y="110" width="22" height="28" rx="2" fill="#fffdf4" stroke="#7a6a4a" stroke-width="1.5"/>
+    <path d="M48 117 h14 M48 122 h14 M48 127 h10 M48 132 h12" stroke="#9bb3c9" stroke-width="1.2"/>
+  </g>
+  <circle cx="60" cy="121" r="5.5" fill="#f1c27d"/>
+  <!-- maglietta -->
+  <path d="M74 98 q22 -10 44 0 l-2 36 h-40z" fill="#4fa35f"/>
+  <path d="M90 92 l6 8 l6 -8" fill="none" stroke="#2f6f3c" stroke-width="2"/>
+  <!-- tracolla e lente -->
+  <path d="M78 96 L112 132" stroke="#7a4b24" stroke-width="2.5"/>
+  <circle cx="112" cy="134" r="5" fill="#cfe8f7" stroke="#7a4b24" stroke-width="2"/>
+  <!-- testa -->
+  <rect x="91" y="84" width="10" height="8" fill="#e3b06d"/>
+  <circle cx="96" cy="70" r="19" fill="#f1c27d"/>
+  <path d="M78 64 q4 -6 10 -4 q4 -6 10 -2 q6 -4 12 2 l1 4 h-33z" fill="#7a4a24"/>
+  <circle cx="89" cy="71" r="2.2" fill="#2b2b2b"/><circle cx="103" cy="71" r="2.2" fill="#2b2b2b"/>
+  <circle cx="84" cy="78" r="3" fill="#f3a0a0" opacity=".6"/><circle cx="108" cy="78" r="3" fill="#f3a0a0" opacity=".6"/>
+  <path d="M90 79 q6 6 12 0" fill="none" stroke="#7a3b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- cappello da esploratore -->
+  <ellipse cx="96" cy="57" rx="28" ry="6" fill="#c9b27a"/>
+  <path d="M80 57 q0 -18 16 -18 q16 0 16 18z" fill="#d8c48e"/>
+  <rect x="80" y="51" width="32" height="4" fill="#8a6a3a"/>
+</svg>

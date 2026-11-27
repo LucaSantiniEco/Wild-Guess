@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#d6ecd2"/>
+  <!-- foglie della giungla -->
+  <path d="M-10 60 q40 10 50 60 q-40 -4 -50 -60z" fill="#5c9a58"/>
+  <path d="M210 40 q-46 14 -52 66 q42 -8 52 -66z" fill="#4d8a4a"/>
+  <path d="M-10 140 q36 -10 54 30 q-38 8 -54 -30z" fill="#6aa864"/>
+  <path d="M210 130 q-36 -6 -50 34 q38 4 50 -34z" fill="#5c9a58"/>
+  <path d="M0 64 q24 18 36 52 M200 46 q-28 20 -38 56" fill="none" stroke="#3d6e3a" stroke-width="1.5"/>
+  <!-- farfalla ornitottera -->
+  <g transform="translate(160 40) rotate(12)">
+    <path d="M0 0 q-20 -14 -24 2 q8 10 24 0z M0 0 q20 -14 24 2 q-8 10 -24 0z" fill="#1d6b3a"/>
+    <path d="M0 2 q-12 4 -12 14 q8 -2 12 -12z M0 2 q12 4 12 14 q-8 -2 -12 -12z" fill="#f2c230"/>
+    <rect x="-1.2" y="-6" width="2.4" height="16" rx="1.2" fill="#222"/>
+  </g>
+  <!-- giacca -->
+  <path d="M52 210 L58 140 q42 -22 84 0 L148 210z" fill="#2c2c34"/>
+  <path d="M86 132 L100 166 L114 132" fill="#f4f1ea"/>
+  <!-- medaglia d'argento -->
+  <path d="M58 146 l8 18 l8 -18" fill="#2f6fb3"/>
+  <circle cx="66" cy="170" r="10" fill="#c9ced6" stroke="#9aa1ab" stroke-width="2"/>
+  <text x="66" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#5b616b">2</text>
+  <!-- testa -->
+  <rect x="91" y="98" width="18" height="18" fill="#e3b07a"/>
+  <ellipse cx="100" cy="76" rx="24" ry="27" fill="#f1c895"/>
+  <!-- capelli bianchi -->
+  <path d="M74 74 q-4 -32 26 -32 q30 0 26 32 q-4 -16 -14 -20 q-12 6 -24 2 q-10 4 -14 18z" fill="#f2f0ec"/>
+  <path d="M80 54 q8 -6 14 -2 M104 50 q8 -2 14 4" fill="none" stroke="#d6d2cb" stroke-width="2" stroke-linecap="round"/>
+  <!-- occhiali tondi -->
+  <circle cx="90" cy="74" r="7" fill="#e8f2f7" stroke="#3a3a3a" stroke-width="2"/>
+  <circle cx="110" cy="74" r="7" fill="#e8f2f7" stroke="#3a3a3a" stroke-width="2"/>
+  <path d="M97 74 h6 M83 73 l-7 -2 M117 73 l7 -2" stroke="#3a3a3a" stroke-width="2"/>
+  <circle cx="90" cy="74" r="2.2" fill="#2b2b2b"/><circle cx="110" cy="74" r="2.2" fill="#2b2b2b"/>
+  <path d="M84 64 q6 -3 11 0 M105 64 q6 -3 11 0" fill="none" stroke="#d6d2cb" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- barba -->
+  <path d="M77 84 q-2 44 23 56 q25 -12 23 -56 q-6 10 -12 9 q-11 -3 -22 0 q-6 1 -12 -9z" fill="#f2f0ec"/>
+  <path d="M92 108 q2 16 7 26 M106 108 q0 14 -4 24" fill="none" stroke="#d6d2cb" stroke-width="2" stroke-linecap="round"/>
+  <path d="M88 92 q12 -7 24 0 q-12 6 -24 0z" fill="#dedad2"/>
+  <path d="M95 98 q5 3 10 0" fill="none" stroke="#b06a5a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#cfe4f3"/>
+  <path d="M-10 150 L50 70 L80 105 L120 50 L180 120 L210 95 V200 H-10z" fill="#8ea3b6"/>
+  <path d="M50 70 L41 82 L50 79 L57 86 L62 82z M120 50 L108 66 L118 62 L126 70 L133 63z" fill="#fff"/>
+  <path d="M-10 160 Q60 132 120 152 T210 148 V200 H-10z" fill="#8cbf78"/>
+  <!-- uccelli lontani -->
+  <path d="M28 34 q5 -5 10 0 q5 -5 10 0 M150 26 q4 -4 8 0 q4 -4 8 0" fill="none" stroke="#3b4a5a" stroke-width="2" stroke-linecap="round"/>
+  <!-- zaino -->
+  <rect x="70" y="94" width="60" height="44" rx="10" fill="#2f5d3a"/>
+  <rect x="94" y="84" width="12" height="12" rx="3" fill="#2f5d3a"/>
+  <!-- gambe -->
+  <rect x="84" y="140" width="13" height="30" fill="#5b6470"/><rect x="103" y="140" width="13" height="30" fill="#5b6470"/>
+  <path d="M80 170 h18 v10 h-22 q0 -10 4 -10z M102 170 h18 q4 0 4 10 h-22z" fill="#6b4226"/>
+  <path d="M78 178 h20 M102 178 h20" stroke="#3a2412" stroke-width="2"/>
+  <!-- giacca -->
+  <path d="M78 98 q22 -10 44 0 l2 44 h-48z" fill="#e8762c"/>
+  <line x1="100" y1="96" x2="100" y2="142" stroke="#b8571c" stroke-width="2"/>
+  <!-- braccia verso il binocolo -->
+  <path d="M80 102 L84 84" stroke="#e8762c" stroke-width="11" stroke-linecap="round"/>
+  <path d="M120 102 L116 84" stroke="#e8762c" stroke-width="11" stroke-linecap="round"/>
+  <!-- testa -->
+  <rect x="95" y="82" width="10" height="8" fill="#e3b06d"/>
+  <circle cx="100" cy="68" r="19" fill="#f1c27d"/>
+  <path d="M92 80 q8 5 16 0" fill="none" stroke="#7a3b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M84 74 q-2 6 2 10 M116 74 q2 6 -2 10" fill="none" stroke="#8a5a32" stroke-width="2"/>
+  <!-- berretto -->
+  <path d="M81 62 q0 -22 19 -22 q19 0 19 22z" fill="#c0392b"/>
+  <rect x="80" y="58" width="40" height="7" rx="3" fill="#e05a4a"/>
+  <circle cx="100" cy="38" r="5" fill="#f4f4f4"/>
+  <!-- binocolo -->
+  <rect x="84" y="63" width="14" height="16" rx="4" fill="#262626"/>
+  <rect x="102" y="63" width="14" height="16" rx="4" fill="#262626"/>
+  <rect x="96" y="67" width="8" height="6" fill="#3a3a3a"/>
+  <circle cx="91" cy="66" r="4" fill="#6fa8d6"/><circle cx="109" cy="66" r="4" fill="#6fa8d6"/>
+  <circle cx="86" cy="80" r="5" fill="#f1c27d"/><circle cx="114" cy="80" r="5" fill="#f1c27d"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#bfe6f7"/>
+  <circle cx="34" cy="34" r="18" fill="#ffd54a"/>
+  <rect y="112" width="200" height="26" fill="#3f9fd6"/>
+  <path d="M0 116 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#e8f6fd" stroke-width="2"/>
+  <rect y="136" width="200" height="64" fill="#f3dc9e"/>
+  <!-- gabbiano che scappa col panino -->
+  <g transform="translate(138 40)">
+    <path d="M-16 -2 q8 -14 16 -2 q8 -14 16 -2" fill="#b0bcc6" stroke="#7d8a96" stroke-width="1"/>
+    <ellipse cx="0" cy="2" rx="13" ry="6" fill="#fff" stroke="#c7cfd6" stroke-width="1"/>
+    <circle cx="11" cy="-1" r="4.5" fill="#fff"/><circle cx="12" cy="-2" r="1" fill="#222"/>
+    <path d="M15 0 l7 1 l-7 2z" fill="#f2b31b"/>
+    <rect x="18" y="1" width="14" height="3" rx="1" fill="#e2b46a"/>
+    <rect x="18" y="4" width="14" height="2" fill="#6fb84f"/>
+    <rect x="18" y="6" width="14" height="3" rx="1" fill="#e2b46a"/>
+  </g>
+  <!-- gambe e infradito -->
+  <rect x="84" y="150" width="12" height="28" fill="#f4c99a"/><rect x="104" y="150" width="12" height="28" fill="#f4c99a"/>
+  <ellipse cx="88" cy="182" rx="13" ry="4" fill="#ff4f8b"/><ellipse cx="112" cy="182" rx="13" ry="4" fill="#ff4f8b"/>
+  <path d="M84 180 l6 -6 l6 6 M104 180 l6 -6 l6 6" fill="none" stroke="#c2185b" stroke-width="2"/>
+  <!-- pantaloncini -->
+  <path d="M78 132 h44 l2 22 h-21 l-3 -8 l-3 8 h-21z" fill="#3d7fc4"/>
+  <!-- braccia -->
+  <path d="M80 100 L70 126" stroke="#ff6f61" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="69" cy="130" r="5.5" fill="#f4c99a"/>
+  <path d="M120 100 L134 112" stroke="#ff6f61" stroke-width="11" stroke-linecap="round"/>
+  <!-- gelato -->
+  <path d="M132 108 l6 18 l6 -18z" fill="#d9a25a"/>
+  <circle cx="138" cy="103" r="7" fill="#ffb3c7"/><circle cx="136" cy="98" r="3" fill="#ffd1dc"/>
+  <circle cx="138" cy="112" r="5.5" fill="#f4c99a"/>
+  <!-- camicia hawaiana -->
+  <path d="M78 98 q22 -10 44 0 l2 36 h-48z" fill="#ff6f61"/>
+  <circle cx="88" cy="108" r="4" fill="#fff59d"/><circle cx="88" cy="108" r="1.5" fill="#ff9800"/>
+  <circle cx="112" cy="104" r="4" fill="#fff"/><circle cx="112" cy="104" r="1.5" fill="#ff9800"/>
+  <circle cx="114" cy="126" r="4" fill="#fff59d"/><circle cx="114" cy="126" r="1.5" fill="#ff9800"/>
+  <circle cx="86" cy="128" r="4" fill="#fff"/><circle cx="86" cy="128" r="1.5" fill="#ff9800"/>
+  <path d="M92 92 l8 10 l8 -10" fill="#f4c99a"/>
+  <!-- macchina fotografica -->
+  <path d="M92 92 L94 112 M108 92 L106 112" stroke="#333" stroke-width="1.5"/>
+  <rect x="91" y="110" width="18" height="12" rx="2" fill="#2b2b2b"/>
+  <circle cx="100" cy="116" r="4" fill="#7fb3d5" stroke="#555" stroke-width="1.5"/>
+  <!-- testa -->
+  <rect x="95" y="84" width="10" height="8" fill="#e8b585"/>
+  <circle cx="100" cy="70" r="19" fill="#f4c99a"/>
+  <circle cx="84" cy="70" r="3" fill="#f08080" opacity=".5"/><circle cx="117" cy="72" r="3" fill="#f08080" opacity=".5"/>
+  <path d="M92 80 q8 6 16 0" fill="none" stroke="#7a3b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- occhiali da sole -->
+  <rect x="84" y="64" width="14" height="9" rx="4" fill="#1d1d1d"/>
+  <rect x="102" y="64" width="14" height="9" rx="4" fill="#1d1d1d"/>
+  <path d="M98 67 h4 M84 67 l-3 -1 M116 67 l3 -1" stroke="#1d1d1d" stroke-width="2"/>
+  <path d="M87 66 l4 0" stroke="#fff" stroke-width="1.5" opacity=".6"/>
+  <!-- cappello di paglia -->
+  <ellipse cx="100" cy="55" rx="31" ry="7" fill="#e8c86a"/>
+  <path d="M84 55 q0 -16 16 -16 q16 0 16 16z" fill="#f0d27a"/>
+  <rect x="84" y="49" width="32" height="5" fill="#e74c3c"/>
+</svg>

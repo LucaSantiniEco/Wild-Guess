@@ -46,6 +46,11 @@ const archivio = {
 const CHIAVE_STAT = "qs-statistiche-v1";
 const CHIAVE_IMPOST = "qs-impostazioni-v1";
 let STAT = archivio.leggi(CHIAVE_STAT, {});
+// set personali di specie, salvati nel browser: [{ nome, specie: [id…] }]
+const CHIAVE_SET = "qs-set-v1";
+let SET = archivio.leggi(CHIAVE_SET, []);
+const salvaSet = () => archivio.scrivi(CHIAVE_SET, SET);
+const SITO_ONLINE = "https://lucasantinieco.github.io/Wild-Guess/";   // i link di condivisione puntano sempre al sito
 
 /* ------------------------------------------------------------ lingua (italiano / inglese) */
 const CHIAVE_LINGUA = "qs-lingua";
@@ -100,6 +105,7 @@ function moduli() {
   const out = [{ val: "tutto", nome: L("Tutte le specie", "All species") }];
   M.gruppi.forEach((g) => out.push({ val: "g:" + g, nome: nomeGruppo(g), tipo: L("Gruppi", "Groups") }));
   M.aree.forEach((a) => out.push({ val: "a:" + a.nome, nome: a.nome, tipo: L("Aree", "Areas") }));
+  SET.forEach((x) => out.push({ val: "p:" + x.nome, nome: "⭐ " + x.nome, tipo: L("I miei set", "My sets") }));
   return out;
 }
 
@@ -110,12 +116,117 @@ function specieDi(mod) {
     const a = M.aree.find((x) => x.nome === mod.slice(2));
     return a ? a.specie.map((id) => perId.get(id)).filter(Boolean) : [];
   }
+  if (mod.startsWith("p:")) {
+    const x = SET.find((y) => y.nome === mod.slice(2));
+    return x ? x.specie.map((id) => perId.get(id)).filter(Boolean) : [];
+  }
   return [];
 }
 
 const CLASSI_IT = { Aves: "Uccelli", Mammalia: "Mammiferi", Reptilia: "Rettili", Amphibia: "Anfibi" };
 const CLASSI_EN = { Aves: "Birds", Mammalia: "Mammals", Reptilia: "Reptiles", Amphibia: "Amphibians" };
 const nomeClasse = (c) => L(CLASSI_IT[c], CLASSI_EN[c]) || c;
+// "Cetartiodactyla (cetacei)" -> "Cetartiodactyla (cetaceans)" in inglese
+const nomeOrdine = (o) => LINGUA === "it" ? o : String(o).replace("(cetacei)", "(cetaceans)").replace("(ungulati)", "(ungulates)");
+
+/* ---- risposta con un livello tassonomico più alto (solo "Scrivo il nome"): punti parziali ---- */
+const PUNTI_LIVELLO = { genere: 0.75, famiglia: 0.5, ordine: 0.25, classe: 0.1 };
+const ORDINI_ALIAS = {
+  Passeriformes: ["passeriformi", "passeracei", "passerines", "songbirds"],
+  Strigiformes: ["strigiformi", "rapaci notturni", "owls"],
+  Accipitriformes: ["accipitriformi", "rapaci diurni", "raptors"],
+  Falconiformes: ["falconiformi", "falchi", "falcons"],
+  Anseriformes: ["anseriformi", "waterfowl"],
+  Piciformes: ["piciformi", "picchi", "woodpeckers"],
+  Charadriiformes: ["caradriiformi", "shorebirds", "waders"],
+  Columbiformes: ["columbiformi", "pigeons and doves"],
+  Galliformes: ["galliformi", "gamebirds"],
+  Rodentia: ["roditori", "rodents"],
+  Chiroptera: ["chirotteri", "pipistrelli", "bats"],
+  Carnivora: ["carnivori", "carnivores"],
+  "Cetartiodactyla (ungulati)": ["artiodactyla", "artiodattili", "cetartiodattili", "ungulati", "even-toed ungulates", "ungulates"],
+  "Cetartiodactyla (cetacei)": ["artiodactyla", "cetartiodattili", "cetacea", "cetacei", "cetaceans", "whales and dolphins"],
+  Eulipotyphla: ["insettivori", "eulipotifli", "insectivores"],
+  Lagomorpha: ["lagomorfi", "lagomorphs"],
+  Squamata: ["squamati", "squamates"],
+  Testudines: ["testuggini", "cheloni", "tartarughe", "turtles", "tortoises"],
+  Anura: ["anuri", "rane e rospi", "frogs", "frogs and toads", "anurans"],
+  Caudata: ["urodeli", "caudati", "salamandre e tritoni", "salamanders", "urodeles"],
+};
+const CLASSI_ALIAS = {
+  Aves: ["aves", "uccelli", "uccello", "birds", "bird"],
+  Mammalia: ["mammalia", "mammiferi", "mammifero", "mammals", "mammal"],
+  Reptilia: ["reptilia", "rettili", "rettile", "reptiles", "reptile"],
+  Amphibia: ["amphibia", "anfibi", "anfibio", "amphibians", "amphibian"],
+};
+function nomiTaxon(livello, nome) {
+  if (!nome) return [];
+  if (livello === "genere") return [norm(nome)];
+  if (livello === "famiglia") return [nome, nome.replace(/idae$/i, "idi"), nome.replace(/idae$/i, "ids")].map(norm);
+  if (livello === "ordine") { const base = nome.replace(/ \(.*\)$/, ""); return [base, base.replace(/iformes$/i, "iformi"), ...(ORDINI_ALIAS[nome] || [])].map(norm); }
+  return (CLASSI_ALIAS[nome] || [nome]).map(norm);
+}
+const taxonDi = (s) => ({ genere: (s.sci || "").split(" ")[0], famiglia: s.famiglia, ordine: s.ordine, classe: classe(s) });
+const simileA = (t, n) => t === n || (n.length >= 6 && levenshtein(t, n) <= 1);
+// il testo è il genere, la famiglia, l'ordine o la classe della specie? (il livello più basso vince)
+function livelloTaxon(t, s, esatto) {
+  const tx = taxonDi(s);
+  for (const liv of ["genere", "famiglia", "ordine", "classe"])
+    if (nomiTaxon(liv, tx[liv]).some((n) => esatto ? t === n : simileA(t, n))) return { livello: liv, nome: liv === "classe" ? nomeClasse(tx[liv]) : tx[liv] };
+  return null;
+}
+function taxonQualsiasi(t, esatto) {
+  for (const o of M.specie) { const r = livelloTaxon(t, o, esatto); if (r) return r; }
+  return null;
+}
+// prima i nomi scritti giusti (così «Corvidae» non diventa «Cervidae»), poi con un errore di battitura
+function taxonRisposta(t, s) {
+  const mio = livelloTaxon(t, s, true);
+  if (mio) return { mio };
+  const altro = taxonQualsiasi(t, true);
+  if (altro) return { altro };
+  return { mio: livelloTaxon(t, s, false), altro: taxonQualsiasi(t, false) };
+}
+const LIVELLO_IT = { genere: ["Genere giusto!", "il genere", "un genere, ma non quello giusto"], famiglia: ["Famiglia giusta!", "la famiglia", "una famiglia, ma non quella giusta"], ordine: ["Ordine giusto!", "l'ordine", "un ordine, ma non quello giusto"], classe: ["Classe giusta!", "la classe", "una classe, ma non quella giusta"] };
+const LIVELLO_EN = { genere: ["Right genus!", "the genus", "a genus, but not the right one"], famiglia: ["Right family!", "the family", "a family, but not the right one"], ordine: ["Right order!", "the order", "an order, but not the right one"], classe: ["Right class!", "the class", "a class, but not the right one"] };
+const testoLivello = (liv, k) => L(LIVELLO_IT[liv][k], LIVELLO_EN[liv][k]);
+const numero = (x) => (+x).toLocaleString(LINGUA === "it" ? "it-IT" : "en-GB", { maximumFractionDigits: 2 });
+
+/* ---- qualifica finale in base alla percentuale di punti (soglie minime, dalla più alta) ---- */
+const QUALIFICHE = [
+  { min: 99, img: "img/darwin.svg",
+    it: ["Reincarnazione di Darwin", "Hai appena aggiunto un capitolo all'«Origine delle specie». Il Beagle ti aspetta in porto."],
+    en: ["Darwin Reincarnated", "You just added a chapter to «On the Origin of Species». The Beagle is waiting for you in the harbour."] },
+  { min: 90, img: "img/wallace.svg",
+    it: ["Wallace, l'eterno secondo", "Bravissimo, ma la gloria se l'è presa un altro. Storia già vista."],
+    en: ["Wallace, the Eternal Runner-up", "Brilliant, but someone else took the glory. We've seen this story before."] },
+  { min: 80, img: "img/linneo.svg",
+    it: ["Linneo in persona", "Dai un nome in latino anche alle briciole sul tavolo."],
+    en: ["Linnaeus in the Flesh", "You give Latin names even to the crumbs on the table."] },
+  { min: 65, img: "img/naturalista.svg",
+    it: ["Apprendista naturalista", "Taccuino pieno di appunti e qualche punto interrogativo: ancora un paio di uscite sul campo e Darwin ti prende a bordo del Beagle."],
+    en: ["Apprentice Naturalist", "A notebook full of notes and a few question marks: a couple more field trips and Darwin will take you aboard the Beagle."] },
+  { min: 50, img: "img/escursionista.svg",
+    it: ["Escursionista appassionato", "Per te ogni uccellino è un passero e ogni rapace è un'aquila."],
+    en: ["Keen Hiker", "To you every little bird is a sparrow and every raptor is an eagle."] },
+  { min: 35, img: "img/turista.svg",
+    it: ["Turista in infradito", "Almeno il gabbiano che ti ha rubato il panino l'hai riconosciuto."],
+    en: ["Tourist in Flip-flops", "At least you recognised the gull that stole your sandwich."] },
+  { min: 20, img: "img/piccione.svg",
+    it: ["Tutto è un piccione", "Per te ogni uccello è un piccione e ogni mammifero è «tipo un cane, ma strano»."],
+    en: ["Everything Is a Pigeon", "To you every bird is a pigeon and every mammal is «like a dog, but weird»."] },
+  { min: 0, img: "img/talpa.svg",
+    it: ["Cieco come una talpa", "Hai giocato a occhi chiusi?"],
+    en: ["Blind as a Mole", "Did you play with your eyes shut?"] },
+];
+const qualificaPer = (perc) => QUALIFICHE.find((q) => perc >= q.min) || QUALIFICHE[QUALIFICHE.length - 1];
+function immagineQualifica(q) {
+  if (q.img && !q.fonte) return { src: q.img, credito: "" };   // illustrazioni disegnate per l'app
+  if (q.img) return { src: q.img, pos: q.pos, credito: `<div class="credito">🖼️ ${L("Ritratto in pubblico dominio", "Public-domain portrait")} · <a href="${q.fonte}" target="_blank" rel="noopener">Wikimedia Commons</a></div>` };
+  const s = perId.get(q.specie);
+  if (!s?.foto.length) return null;
+  return { src: s.foto[0], credito: creditoFoto(s.foto[0]) };
+}
 // toglie dal modulo le specie degli ordini esclusi
 function filtraOrdini(pool, esclusi) {
   if (!esclusi?.length) return pool;
@@ -140,7 +251,7 @@ function selectModuli(id, valore) {
 
 /* ------------------------------------------------------------ navigazione */
 
-const pagine = { home, esplora, aree, statistiche, crediti };
+const pagine = { home, esplora, aree, statistiche, crediti, set: paginaSet };
 if (STATICO) delete pagine.aree;
 function vai(p, ...arg) {
   Q = p === "quiz" ? Q : null;
@@ -191,7 +302,8 @@ async function carica() {
 
 function home() {
   if (M.errore) { app.innerHTML = `<div class="card"><h1>${L("Problema", "Problem")}</h1><p>${esc(M.errore)}</p></div>`; return; }
-  const imp = archivio.leggi(CHIAVE_IMPOST, { modulo: "tutto", tipo: "foto", risposta: "scrivi", n: "20", adattivo: true, aiuto: false, ripeti: true, difficolta: "alta" });
+  // impostazioni salvate sopra quelle predefinite (alcune pagine salvano solo il modulo scelto)
+  const imp = { modulo: "tutto", tipo: "foto", risposta: "scrivi", n: "20", adattivo: true, aiuto: false, ripeti: true, difficolta: "alta", ...archivio.leggi(CHIAVE_IMPOST, {}) };
   if (!moduli().some((m) => m.val === imp.modulo)) imp.modulo = "tutto";
   const nFoto = M.specie.reduce((a, s) => a + s.foto.length, 0);
   const nSuoni = M.specie.reduce((a, s) => a + s.suoni.length, 0);
@@ -200,7 +312,8 @@ function home() {
     <h1>${L("Allenati a riconoscere le specie", "Practise identifying species")}</h1>
     <p class="muto">${M.specie.length} ${L("specie", "species")} · ${nFoto} ${L("foto", "photos")} · ${nSuoni} ${L("suoni", "sounds")}</p>
     <div class="card" style="margin-top:16px">
-      <div class="campo"><span class="etichetta">${L("Modulo", "Module")}</span>${selectModuli("modulo", imp.modulo)}</div>
+      <div class="campo"><span class="etichetta">${L("Modulo", "Module")}</span>${selectModuli("modulo", imp.modulo)}
+        <div class="piccolo" style="margin-top:6px"><a href="#" data-vai="set">⭐ ${SET.length ? L(`I miei set (${SET.length})`, `My sets (${SET.length})`) : L("Crea un set di specie su misura", "Create your own species set")}</a></div></div>
       <div class="campo" id="campo-ordini"></div>
       <div class="campo"><span class="etichetta">${L("Cosa riconoscere", "What to identify")}</span>
         <div class="scelte" id="tipo">
@@ -209,7 +322,8 @@ function home() {
       <div class="campo"><span class="etichetta">${L("Come rispondere", "How to answer")}</span>
         <div class="scelte">
           ${pill("risposta", "scrivi", L("⌨️ Scrivo il nome", "⌨️ Type the name"), imp.risposta)}${pill("risposta", "scelta", L("🔘 Scelta multipla", "🔘 Multiple choice"), imp.risposta)}
-        </div><div class="muto piccolo" style="margin-top:6px">${L("Puoi scrivere il nome comune o quello scientifico; piccoli errori di battitura sono tollerati.", "You can type the common or the scientific name; small typos are tolerated.")}</div></div>
+        </div><div class="muto piccolo" style="margin-top:6px">${L("Puoi scrivere il nome comune o quello scientifico; piccoli errori di battitura sono tollerati. Se non sai la specie, scrivi il genere (0,75 punti), la famiglia (0,5), l'ordine (0,25) o la classe (0,1).",
+       "You can type the common or the scientific name; small typos are tolerated. If you don't know the species, type the genus (0.75 points), family (0.5), order (0.25) or class (0.1).")}</div></div>
       <div class="campo" id="campo-diff"><span class="etichetta">${L("Difficoltà della scelta multipla", "Multiple-choice difficulty")}</span>
         <div class="scelte">
           ${pill("difficolta", "alta", L("🔥 Alta", "🔥 Hard"), imp.difficolta || "alta")}${pill("difficolta", "media", L("⚖️ Media", "⚖️ Medium"), imp.difficolta || "alta")}${pill("difficolta", "bassa", L("🌱 Bassa", "🌱 Easy"), imp.difficolta || "alta")}
@@ -246,7 +360,7 @@ function home() {
       <div class="riga" style="margin:8px 0"><button type="button" id="ord-tutti">${L("Tutti", "All")}</button><button type="button" id="ord-nessuno">${L("Nessuno", "None")}</button></div>
       ${classi.map((c) => `<div style="margin:12px 0 6px"><label style="cursor:pointer"><input type="checkbox" class="ord-classe" data-c="${esc(c)}"> <strong>${esc(nomeClasse(c))}</strong></label></div>
         <div class="scelte">${Object.entries(perClasse[c]).sort((a, b) => a[0].localeCompare(b[0])).map(([o, n]) =>
-          `<label class="piccolo"><input type="checkbox" class="ord" data-c="${esc(c)}" value="${esc(o)}" ${esclusi.has(o) ? "" : "checked"}>${esc(o)} <span class="muto">${n}</span></label>`).join("")}</div>`).join("")}
+          `<label class="piccolo"><input type="checkbox" class="ord" data-c="${esc(c)}" value="${esc(o)}" ${esclusi.has(o) ? "" : "checked"}>${esc(nomeOrdine(o))} <span class="muto">${n}</span></label>`).join("")}</div>`).join("")}
     </details>`;
     const leggi = () => { $$("#campo-ordini .ord").forEach((el) => el.checked ? esclusi.delete(el.value) : esclusi.add(el.value)); aggiorna(); };
     $$("#campo-ordini .ord").forEach((el) => (el.onchange = leggi));
@@ -341,7 +455,7 @@ function iniziaQuiz(opz, soloSpecie = null) {
     if (!tipo) tipo = s.foto.length && s.suoni.length ? caso(["img", "snd"]) : s.foto.length ? "img" : "snd";
     return { s, tipo, media: nuovoMedia(s, tipo) };
   });
-  Q = { opz, pool: pool.length >= 4 ? pool : M.specie, domande, i: 0, giuste: 0, errori: [], fase: "domanda" };
+  Q = { opz, pool: pool.length >= 4 ? pool : M.specie, domande, i: 0, giuste: 0, punti: 0, errori: [], fase: "domanda" };
   vai("quiz");
   mostraDomanda();
 }
@@ -375,14 +489,14 @@ function mostraDomanda() {
       <div class="riga" style="margin-top:10px"><span class="spazio"></span><button id="nonso">${L("Non lo so", "I don't know")}</button></div>`;
   } else {
     risposta = `<form id="f" autocomplete="off">
-        <input type="text" id="r" placeholder="${L("Nome comune o scientifico…", "Common or scientific name…")}" ${Q.opz.aiuto ? 'list="nomi"' : ""} autocapitalize="off" spellcheck="false">
+        <input type="text" id="r" placeholder="${L("Nome comune o scientifico (o genere, famiglia, ordine…)", "Common or scientific name (or genus, family, order…)")}" ${Q.opz.aiuto ? 'list="nomi"' : ""} autocapitalize="off" spellcheck="false">
         <button class="primario">${L("Rispondi", "Answer")}</button><button type="button" id="nonso">${L("Non lo so", "I don't know")}</button>
       </form>${Q.opz.aiuto ? `<datalist id="nomi">${nomiSuggeriti()}</datalist>` : ""}`;
   }
 
   app.innerHTML = `
     <div class="riga"><strong>${L("Domanda", "Question")} ${Q.i + 1} ${L("di", "of")} ${tot}</strong>${d.ripetizione ? `<span class="badge">🔁 ${L("ripasso", "review")}</span>` : ""}<span class="spazio"></span>
-      <span class="muto">✓ ${Q.giuste} · ✗ ${Q.errori.length}${Q.opz.ripeti ? ` · 🔁 ${L("da rifare", "to redo")}: ${Q.domande.slice(Q.i).filter((x) => x.ripetizione).length}` : ""}</span>
+      <span class="muto">✓ ${Q.giuste} · ✗ ${Q.errori.length}${Q.punti !== Q.giuste ? ` · ⭐ ${numero(Q.punti)}` : ""}${Q.opz.ripeti ? ` · 🔁 ${L("da rifare", "to redo")}: ${Q.domande.slice(Q.i).filter((x) => x.ripetizione).length}` : ""}</span>
       <button id="esci" title="${L("Termina il quiz", "End the quiz")}">${L("Termina", "End")}</button></div>
     <div class="barra"><div style="width:${(Q.i / tot) * 100}%"></div></div>
     ${mediaHtml}
@@ -400,8 +514,18 @@ function mostraDomanda() {
   }
 }
 
+// suggerimenti mentre scrivi: nomi comuni (italiano e inglese), scientifici, generi, famiglie, ordini e classi del modulo
 function nomiSuggeriti() {
-  return Q.pool.map((s) => `<option value="${esc(s.comune)}">`).join("");
+  const voci = new Map();   // valore -> etichetta
+  const metti = (v, etichetta = "") => { if (v && !voci.has(v)) voci.set(v, etichetta); };
+  for (const s of Q.pool) { metti(s.comune); metti(s.alt); metti(s.sci); }
+  for (const s of Q.pool) {
+    metti((s.sci || "").split(" ")[0], L("genere", "genus"));
+    metti(s.famiglia, L("famiglia", "family"));
+    metti((s.ordine || "").replace(/ \(.*\)$/, ""), L("ordine", "order"));
+    metti(nomeClasse(classe(s)), L("classe", "class"));
+  }
+  return [...voci].map(([v, e]) => `<option value="${esc(v)}"${e ? ` label="${esc(e)}"` : ""}>`).join("");
 }
 
 let classePerGruppo = null;
@@ -460,14 +584,15 @@ function valuta(testo, s) {
   if (!t) return { esito: "no" };
   const nomi = [norm(s.comune), norm(s.sci), norm(s.alt)].filter(Boolean);
   if (nomi.includes(t)) return { esito: "ok" };
+  const { mio: tx, altro: sb } = taxonRisposta(t, s);
+  if (tx) return { esito: "parziale", ...tx, punti: PUNTI_LIVELLO[tx.livello] };
   const altra = M.specie.find((o) => o.id !== s.id && (norm(o.comune) === t || (o.alt && norm(o.alt) === t) || (o.sci && norm(o.sci) === t)));
   if (altra) return { esito: "no", altra };
   for (const n of nomi) {
     const toll = n.length <= 4 ? 0 : n.length <= 8 ? 1 : 2;
     if (levenshtein(t, n) <= toll) return { esito: "quasi" };
   }
-  const gen = norm((s.sci || "").split(" ")[0]);
-  if (gen && t === gen) return { esito: "no", nota: L("Il genere è giusto! Manca la specie.", "The genus is right! The species is missing.") };
+  if (sb) return { esito: "no", nota: `${sb.nome} ${L("è", "is")} ${testoLivello(sb.livello, 2)}.` };
   return { esito: "no" };
 }
 
@@ -480,9 +605,9 @@ function rispondi(r) {
   else if (typeof r === "object") v = r.id === d.s.id ? { esito: "ok" } : { esito: "no", altra: r };
   else v = valuta(r, d.s);
   d.risposta = typeof r === "string" ? r : r?.comune;
-  const giusta = v.esito !== "no";
+  const giusta = v.esito === "ok" || v.esito === "quasi";   // genere/famiglia/… danno punti, ma la specie resta da imparare
   registra(d.s.id, giusta);
-  if (!d.ripetizione) { if (giusta) Q.giuste++; else Q.errori.push(d); }
+  if (!d.ripetizione) { Q.punti += giusta ? 1 : v.punti || 0; if (giusta) Q.giuste++; else Q.errori.push(d); }
   let riproposta = false;
   if (!giusta && Q.opz.ripeti) {
     // la stessa specie torna fra 3–5 domande (o in fondo), possibilmente con un'altra foto/registrazione
@@ -504,10 +629,12 @@ function rispondi(r) {
     $("#f").innerHTML = `<input type="text" value="${esc(r || "")}" disabled>`;
   }
 
-  const titolo = { ok: L("✅ Giusto!", "✅ Correct!"), quasi: L("✅ Quasi perfetto", "✅ Almost perfect"), no: v.nonso ? L("🤔 Ecco la risposta", "🤔 Here's the answer") : L("❌ Sbagliato", "❌ Wrong") }[v.esito];
+  const titolo = { ok: L("✅ Giusto!", "✅ Correct!"), quasi: L("✅ Quasi perfetto", "✅ Almost perfect"),
+    parziale: v.livello ? `🟡 ${testoLivello(v.livello, 0)} ${d.ripetizione ? "" : `+${numero(v.punti)} ${L("punti", "points")}`}` : "", no: v.nonso ? L("🤔 Ecco la risposta", "🤔 Here's the answer") : L("❌ Sbagliato", "❌ Wrong") }[v.esito];
   let note = "";
   if (v.esito === "quasi") note = `<div class="piccolo">${L("Attenzione all'ortografia: si scrive", "Watch the spelling: it's")} <strong>${esc(d.s.comune)}</strong>${d.s.sci ? ` / <em>${esc(d.s.sci)}</em>` : ""}.</div>`;
   if (v.altra) note = `<div class="piccolo">${L("Hai risposto", "You answered")} <strong>${esc(v.altra.comune)}</strong>${v.altra.sci ? ` (<em>${esc(v.altra.sci)}</em>)` : ""}: ${L("è un'altra specie.", "that's a different species.")} <a href="#" id="confronta">${L("Confrontale", "Compare them")}</a></div>`;
+  if (v.esito === "parziale") note = `<div class="piccolo">${L("Hai indicato", "You named")} ${testoLivello(v.livello, 1)} <em>${esc(v.nome)}</em>${d.ripetizione ? "" : ` (${L("vale", "worth")} ${numero(v.punti)} ${L("invece di 1", "instead of 1")})`}. ${L("La specie è quella qui sopra.", "The species is shown above.")}</div>`;
   if (v.nota) note = `<div class="piccolo">${esc(v.nota)}</div>`;
 
   // solo suono: dopo la risposta compare la foto al posto dell'icona, sopra la barra dell'audio
@@ -564,20 +691,29 @@ function fineQuiz() {
   const fatte = Q.domande.slice(0, Q.fase === "esito" ? Q.i + 1 : Q.i);
   const tot = fatte.filter((d) => !d.ripetizione).length;  // il punteggio conta solo il primo tentativo
   const ripassi = fatte.length - tot;
-  const perc = tot ? Math.round((Q.giuste / tot) * 100) : 0;
+  const punti = Q.punti, giuste = Q.giuste;
+  const perc = tot ? Math.round((punti / tot) * 1000) / 10 : 0;   // es. 87,5
   const opz = Q.opz;
   const errori = Q.errori;
   Q = null;
-  const frase = perc === 100 ? L("Perfetto! 🏆", "Perfect! 🏆") : perc >= 80 ? L("Ottimo lavoro! 🎉", "Great job! 🎉") : perc >= 50 ? L("Buon allenamento 👍", "Good practice 👍") : L("Continua così, migliorerai! 💪", "Keep going, you'll get better! 💪");
+  const q = tot ? qualificaPer(perc) : null;
+  const im = q && immagineQualifica(q);
   app.innerHTML = `
     <div class="card centro">
-      <div class="risultato-grande">${tot ? `${perc}%` : "–"}</div>
-      <div>${frase}</div>
-      <p class="muto">${L(`${tot - errori.length} giuste al primo colpo su ${tot}`, `${tot - errori.length} right first time out of ${tot}`)}${ripassi ? L(` · ${ripassi} ${ripassi === 1 ? "ripasso" : "ripassi"} per sistemare gli errori`, ` · ${ripassi} ${ripassi === 1 ? "review" : "reviews"} to fix the mistakes`) : ""}</p>
+      ${q ? `<div class="qualifica">
+        ${im ? `<img class="ritratto" src="${im.src}" alt=""${im.pos ? ` style="object-position:${im.pos}"` : ""}>` : ""}
+        <div class="nome-qualifica">${esc(L(q.it[0], q.en[0]))}</div>
+        <div class="battuta">${esc(L(q.it[1], q.en[1]))}</div>
+        ${im?.credito || ""}
+      </div>` : ""}
+      <div class="risultato-grande">${tot ? `${numero(perc)}%` : "–"}</div>
+      <p class="muto">${punti !== giuste ? L(`${numero(punti)} punti su ${tot} · `, `${numero(punti)} points out of ${tot} · `) : ""}${L(`${giuste} giuste al primo colpo su ${tot}`, `${giuste} right first time out of ${tot}`)}${ripassi ? L(` · ${ripassi} ${ripassi === 1 ? "ripasso" : "ripassi"} per sistemare gli errori`, ` · ${ripassi} ${ripassi === 1 ? "review" : "reviews"} to fix the mistakes`) : ""}</p>
       <div class="riga" style="justify-content:center">
         ${errori.length ? `<button class="primario" id="ripeti">${L("Ripassa gli errori", "Review mistakes")} (${errori.length})</button>` : ""}
         <button id="ancora">${L("Nuovo quiz", "New quiz")}</button><button data-vai="home">${L("Cambia impostazioni", "Change settings")}</button>
       </div>
+      ${q ? `<details class="scala"><summary>${L("Tutte le qualifiche", "All ranks")}</summary>
+        <ol>${QUALIFICHE.map((x, k) => `<li${x === q ? ' class="tua"' : ""}><strong>${esc(L(x.it[0], x.en[0]))}</strong> <span class="muto">${k ? `${x.min}–${QUALIFICHE[k - 1].min}%` : `≥ ${x.min}%`}</span></li>`).join("")}</ol></details>` : ""}
     </div>
     ${errori.length ? `<h2>${L("Da ripassare", "To review")}</h2><div class="griglia">${errori.map((d) => schedaHtml(d.s, false, d.risposta)).join("")}</div>` : ""}`;
   $("#ancora").onclick = () => iniziaQuiz(opz);
@@ -596,6 +732,7 @@ function esplora() {
       <div style="flex:1;min-width:200px">${selectModuli("modulo", imp.modulo)}</div>
       <input type="search" id="filtro" placeholder="${L("Cerca…", "Search…")}" style="flex:1;min-width:160px">
       <label class="scelte"><label><input type="checkbox" id="nascondi"> ${L("🙈 Nascondi i nomi", "🙈 Hide names")}</label></label>
+      <button data-vai="set">⭐ ${L("I miei set", "My sets")}${SET.length ? ` (${SET.length})` : ""}</button>
     </div>
     <div class="griglia" id="griglia"></div>`;
   const disegna = () => {
@@ -663,7 +800,7 @@ function apriDettaglio(s, fotoIniziale, nascondi = false) {
     ${principale ? `<div class="media" style="margin-top:12px"><img id="grande" src="${principale}" alt=""></div><div id="cred-foto">${creditoFoto(principale)}</div>` : ""}
     ${s.foto.length > 1 ? `<div class="miniature">${s.foto.map((f) => `<img src="${f}" loading="lazy" alt="">`).join("")}</div>` : ""}
     ${s.suoni.map((x) => `<div style="margin-top:10px"><audio controls preload="none" src="${x.url}" style="width:min(460px,100%)"></audio>${creditoHtml(x)}</div>`).join("")}
-    <div class="muto piccolo" style="margin-top:10px">${s.famiglia ? `${L("Famiglia", "Family")}: <em>${esc(s.famiglia)}</em> · ${L("Ordine", "Order")}: <em>${esc(s.ordine || "?")}</em> · ` : ""}${L("Gruppi", "Groups")}: ${s.gruppi.map((g) => esc(nomeGruppo(g))).join(", ")}${s.alt ? ` · ${L("in inglese", "in Italian")}: ${esc(s.alt)}` : ""}${STAT[s.id] ? ` · ${L("le tue risposte", "your answers")}: ${STAT[s.id].g}/${STAT[s.id].v} ${L("giuste", "right")}` : ""}</div>
+    <div class="muto piccolo" style="margin-top:10px">${s.famiglia ? `${L("Famiglia", "Family")}: <em>${esc(s.famiglia)}</em> · ${L("Ordine", "Order")}: <em>${esc(nomeOrdine(s.ordine || "?"))}</em> · ` : ""}${L("Gruppi", "Groups")}: ${s.gruppi.map((g) => esc(nomeGruppo(g))).join(", ")}${s.alt ? ` · ${L("in inglese", "in Italian")}: ${esc(s.alt)}` : ""}${STAT[s.id] ? ` · ${L("le tue risposte", "your answers")}: ${STAT[s.id].g}/${STAT[s.id].v} ${L("giuste", "right")}` : ""}</div>
   </div>`;
   document.body.appendChild(velo);
   const chiudi = () => { $$("audio", velo).forEach((a) => a.pause()); velo.remove(); document.removeEventListener("keydown", esc_); };
@@ -768,6 +905,168 @@ function editorArea(area) {
   $("#elimina")?.addEventListener("click", () => { if (confirm(L(`Eliminare l'area "${area.nome}"? (le foto non vengono toccate)`, `Delete the area "${area.nome}"? (photos are not touched)`))) invia({ nome: area.nome, elimina: true }); });
 }
 
+/* ------------------------------------------------------------ I MIEI SET */
+
+function paginaSet() {
+  app.innerHTML = `
+    <h1>⭐ ${L("I miei set", "My sets")}</h1>
+    <p class="muto">${L(`Un set è un gruppo di specie scelto da te (es. «Rapaci notturni», «Esame di zoologia»): compare tra i moduli quando giochi o studi.
+      I set restano salvati in questo browser; con 🔗 Condividi ottieni un link che apre il set su qualunque computer (utile anche come copia di riserva).`,
+      `A set is a group of species you choose (e.g. "Owls", "Zoology exam"): it shows up among the modules when you play or study.
+      Sets are saved in this browser; 🔗 Share gives you a link that opens the set on any computer (also handy as a backup).`)}</p>
+    <div class="riga" style="margin:14px 0"><button class="primario" id="nuovo">${L("+ Nuovo set", "+ New set")}</button></div>
+    ${SET.length ? `<table><thead><tr><th>${L("Set", "Set")}</th><th>${L("Specie", "Species")}</th><th></th></tr></thead><tbody>
+      ${SET.map((x, k) => `<tr><td><strong>${esc(x.nome)}</strong></td><td>${x.specie.filter((id) => perId.has(id)).length}</td>
+        <td style="text-align:right;white-space:nowrap"><button data-gioca="${k}">${L("Gioca", "Play")}</button> <button data-studia="${k}">${L("Studia", "Study")}</button>
+        <button data-modifica="${k}">${L("Modifica", "Edit")}</button> <button data-condividi="${k}">🔗 ${L("Condividi", "Share")}</button></td></tr>`).join("")}
+      </tbody></table>` : `<p class="muto">${L("Non hai ancora nessun set.", "You have no sets yet.")}</p>`}`;
+  const usa = (k, pagina) => {
+    const imp = archivio.leggi(CHIAVE_IMPOST, {});
+    imp.modulo = "p:" + SET[k].nome;
+    archivio.scrivi(CHIAVE_IMPOST, imp);
+    vai(pagina);
+  };
+  $("#nuovo").onclick = () => editorSet(null);
+  $$("[data-gioca]").forEach((b) => (b.onclick = () => usa(+b.dataset.gioca, "home")));
+  $$("[data-studia]").forEach((b) => (b.onclick = () => usa(+b.dataset.studia, "esplora")));
+  $$("[data-modifica]").forEach((b) => (b.onclick = () => editorSet(SET[+b.dataset.modifica])));
+  $$("[data-condividi]").forEach((b) => (b.onclick = () => condividiSet(SET[+b.dataset.condividi], b)));
+}
+
+// da una riga di testo (nome comune italiano/inglese, scientifico, «Nome - Nome scientifico", elenco puntato…) alla specie
+function trovaSpecie(riga) {
+  const t = String(riga).replace(/^\s*(?:[-*•·]|\d+[.)])\s*/, "").replace(/\s*\(.*?\)\s*/g, " ").trim();
+  if (!t) return null;
+  const prove = [t, ...t.split(/\s+[-–—]\s+|\t|;|,/)].map(norm).filter(Boolean);
+  const nomi = (x) => [x.it, x.en, x.sci].filter(Boolean).map(norm);
+  for (const n of prove) { const s = M.specie.find((x) => nomi(x).includes(n)); if (s) return s; }
+  const bin = t.match(/\b[A-Z][a-z]+ [a-z]{3,}\b/);   // un binomio dentro una frase
+  if (bin) { const s = M.specie.find((x) => norm(x.sci) === norm(bin[0])); if (s) return s; }
+  for (const n of prove) {   // «Barbagianni» -> «Barbagianni comune», se è l'unica specie che inizia così
+    const c = M.specie.filter((x) => nomi(x).some((y) => y.startsWith(n + " ")));
+    if (c.length === 1) return c[0];
+  }
+  for (const n of prove) {
+    if (n.length < 7) continue;
+    const s = M.specie.find((x) => nomi(x).some((y) => levenshtein(n, y) <= 1));
+    if (s) return s;
+  }
+  return null;
+}
+
+function editorSet(set, proposta) {
+  const sel = new Set(set ? set.specie.filter((id) => perId.has(id)) : proposta?.specie || []);
+  app.innerHTML = `
+    <h1>${set ? L("Modifica set", "Edit set") : L("Nuovo set", "New set")}</h1>
+    <div class="card">
+      <div class="campo"><span class="etichetta">${L("Nome del set", "Set name")}</span>
+        <input type="text" id="nome" value="${esc(set?.nome || proposta?.nome || "")}" placeholder="${L("es. Rapaci notturni", "e.g. Owls")}"></div>
+      <div class="campo"><span class="etichetta">${L("Specie", "Species")} <span class="muto" id="conta"></span></span>
+        <p class="muto piccolo" style="margin:0 0 8px">${L("Clicca le schede per aggiungerle o toglierle. Usa il modulo e la ricerca per trovarle più in fretta.", "Click the cards to add or remove them. Use the module and the search box to find them faster.")}</p>
+        <div class="riga" style="margin-bottom:10px">
+          <div style="flex:1;min-width:180px">${selectModuli("fonte", "tutto")}</div>
+          <input type="search" id="filtro" placeholder="${L("Cerca (nome, genere, famiglia…)", "Search (name, genus, family…)")}" style="flex:1;min-width:160px">
+          <label class="piccolo"><input type="checkbox" id="solo-scelte"> ${L("solo quelle scelte", "selected only")}</label>
+        </div>
+        <div class="riga" style="margin-bottom:10px"><button id="tutte">${L("Aggiungi tutte quelle visibili", "Add all visible")}</button><button id="nessuna">${L("Togli tutte quelle visibili", "Remove all visible")}</button></div>
+        <div class="griglia" id="griglia"></div></div>
+      <div class="campo"><span class="etichetta">${L("Oppure incolla un elenco di nomi", "Or paste a list of names")}</span>
+        <textarea id="incolla" rows="4" style="width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--bordo);background:var(--card);color:var(--testo)"
+          placeholder="${L("Un nome per riga, comune o scientifico (es. Allocco, Strix aluco)", "One name per line, common or scientific (e.g. Tawny Owl, Strix aluco)")}"></textarea>
+        <div class="riga" style="margin-top:6px"><button id="aggiungi-elenco">${L("Aggiungi dall'elenco", "Add from list")}</button><span class="piccolo" id="esito-elenco"></span></div></div>
+      <div class="riga"><button class="primario" id="salva">${L("Salva set", "Save set")}</button><button data-vai="set">${L("Annulla", "Cancel")}</button><span class="spazio"></span>
+        ${set ? `<button class="pericolo" id="elimina">${L("Elimina set", "Delete set")}</button>` : ""}</div>
+    </div>`;
+
+  const conta = () => ($("#conta").textContent = `(${sel.size} ${L("scelte", "selected")})`);
+  const visibili = () => {
+    const f = norm($("#filtro").value);
+    return specieDi($("#fonte").value).filter((s) => (!$("#solo-scelte").checked || sel.has(s.id))
+      && (!f || norm([s.comune, s.alt, s.sci, s.famiglia, s.ordine].join(" ")).includes(f)));
+  };
+  const disegna = () => {
+    const lista = visibili();
+    $("#griglia").innerHTML = lista.map((s) => schedaHtml(s, false).replace('class="scheda"', `class="scheda selezionabile${sel.has(s.id) ? " scelta" : ""}"`)).join("")
+      || `<p class="muto">${L("Nessuna specie.", "No species.")}</p>`;
+    $$("#griglia .scheda").forEach((el) => (el.onclick = () => {
+      const id = el.dataset.id;
+      sel.has(id) ? sel.delete(id) : sel.add(id);
+      el.classList.toggle("scelta", sel.has(id));
+      conta();
+      if ($("#solo-scelte").checked && !sel.has(id)) el.remove();
+    }));
+    conta();
+  };
+  $("#fonte").onchange = disegna; $("#filtro").oninput = disegna; $("#solo-scelte").onchange = disegna;
+  if (proposta) $("#solo-scelte").checked = true;   // set condiviso: mostra subito le sue specie
+  $("#tutte").onclick = () => { visibili().forEach((s) => sel.add(s.id)); disegna(); };
+  $("#nessuna").onclick = () => { visibili().forEach((s) => sel.delete(s.id)); disegna(); };
+  $("#aggiungi-elenco").onclick = () => {
+    const righe = $("#incolla").value.split("\n").map((x) => x.trim()).filter(Boolean);
+    const mancanti = [];
+    let n = 0;
+    for (const r of righe) { const s = trovaSpecie(r); if (s) { if (!sel.has(s.id)) n++; sel.add(s.id); } else mancanti.push(r); }
+    $("#incolla").value = mancanti.join("\n");
+    $("#esito-elenco").innerHTML = `✅ ${n} ${L("aggiunte", "added")}` + (mancanti.length
+      ? ` · <span style="color:var(--no)">${mancanti.length} ${L("non trovate (rimaste nel riquadro)", "not found (left in the box)")}</span>` : "");
+    $("#solo-scelte").checked = true;
+    disegna();
+  };
+  disegna();
+
+  $("#salva").onclick = () => {
+    const nome = $("#nome").value.trim();
+    if (!nome) { alert(L("Dai un nome al set.", "Give the set a name.")); $("#nome").focus(); return; }
+    if (!sel.size) { alert(L("Scegli almeno una specie.", "Pick at least one species.")); return; }
+    const altro = SET.find((x) => x.nome === nome && x !== set);
+    if (altro && !confirm(L(`Esiste già un set "${nome}": sostituirlo?`, `A set called "${nome}" already exists: replace it?`))) return;
+    SET = SET.filter((x) => x !== altro);
+    const nuovo = { nome, specie: [...sel] };
+    const i = set ? SET.indexOf(set) : -1;
+    if (i >= 0) SET[i] = nuovo; else SET.push(nuovo);
+    salvaSet();
+    const imp = archivio.leggi(CHIAVE_IMPOST, {});
+    if (set && imp.modulo === "p:" + set.nome) { imp.modulo = "p:" + nome; archivio.scrivi(CHIAVE_IMPOST, imp); }
+    vai("set");
+  };
+  $("#elimina")?.addEventListener("click", () => {
+    if (!confirm(L(`Eliminare il set "${set.nome}"?`, `Delete the set "${set.nome}"?`))) return;
+    SET = SET.filter((x) => x !== set);
+    salvaSet();
+    vai("set");
+  });
+}
+
+// il link contiene il nome del set e i nomi scientifici delle specie: funziona sul sito online (e anche in locale)
+function linkSet(set) {
+  const sci = set.specie.map((id) => perId.get(id)?.sci).filter(Boolean);
+  return SITO_ONLINE + "#set=" + encodeURIComponent(set.nome) + "&specie=" + sci.map((s) => encodeURIComponent(s).replace(/%20/g, "+")).join(",");
+}
+async function condividiSet(set, bottone) {
+  const url = linkSet(set);
+  try {
+    await navigator.clipboard.writeText(url);
+    const prima = bottone.textContent;
+    bottone.textContent = "✅ " + L("Link copiato!", "Link copied!");
+    setTimeout(() => (bottone.textContent = prima), 2500);
+  } catch {
+    prompt(L("Copia questo link:", "Copy this link:"), url);
+  }
+}
+// all'avvio: un link #set=… propone di importare il set
+function importaDaLink() {
+  const h = location.hash.slice(1);
+  if (!h.startsWith("set=")) return false;
+  const par = new URLSearchParams(h);
+  const nome = par.get("set") || L("Set condiviso", "Shared set");
+  const ids = (par.get("specie") || "").split(",").map((x) => "s:" + norm(x)).filter((id) => perId.has(id));
+  history.replaceState(null, "", location.pathname + location.search);
+  if (!ids.length) return false;
+  editorSet(null, { nome, specie: ids });
+  app.insertAdjacentHTML("afterbegin", `<div class="avviso" style="margin-bottom:12px">🔗 ${L(`Ti hanno condiviso il set «${esc(nome)}» con ${ids.length} specie: controllalo e premi «Salva set» per tenerlo.`, `Someone shared the set "${esc(nome)}" with ${ids.length} species: check it and press "Save set" to keep it.`)}</div>`);
+  return true;
+}
+
 /* ------------------------------------------------------------ CREDITI */
 
 function crediti() {
@@ -779,13 +1078,17 @@ function crediti() {
   }
   app.innerHTML = `
     <h1>${L("Crediti", "Credits")}</h1>
+    <div class="card" style="margin:10px 0 16px">🪶 <strong>Wild Guess</strong> ${L("è stato ideato e realizzato da", "was conceived and created by")} <strong>Luca Santini</strong>
+      (<a href="https://ecaslab.com" target="_blank" rel="noopener">ecaslab.com</a>).</div>
     <p class="muto">${L(`Tutte le foto vengono da <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> e tutti i suoni da
       <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto</a>. Restano dei rispettivi autori e sono usati secondo le loro
       licenze Creative Commons, indicate qui sotto per ogni file. Le foto sono state solo ridimensionate e i suoni convertiti di formato, senza altre modifiche.
+      Le illustrazioni delle qualifiche finali sono state disegnate per quest'app.
       Questo è un progetto didattico senza scopo di lucro.`,
       `All photos come from <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> and all sounds from
       <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto</a>. They belong to their authors and are used under their
       Creative Commons licences, listed below for each file. Photos were only resized and sounds only converted to another format, with no other changes.
+      The illustrations of the final ranks were drawn for this app.
       This is a non-commercial educational project.`)}</p>
     <p class="muto piccolo">${Object.entries(conta).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${esc(k)}: ${n}`).join(" · ")}</p>
     <input type="search" id="filtro" placeholder="${L("Cerca una specie o un autore…", "Search a species or an author…")}" style="margin:10px 0 14px">
@@ -846,4 +1149,5 @@ if (!STATICO) setInterval(async () => {
 
 /* ------------------------------------------------------------ avvio */
 $("#lingua").onclick = cambiaLingua;
-carica().then((ok) => ok && vai("home"));
+carica().then((ok) => ok && !importaDaLink() && vai("home"));
+window.addEventListener("hashchange", () => { if (M && !Q) importaDaLink(); });
