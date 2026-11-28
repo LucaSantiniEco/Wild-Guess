@@ -396,16 +396,16 @@ function home() {
     if ($('input[name=tipo]:checked')?.disabled) $('input[name=tipo]:not(:disabled)').checked = true;
     // difficoltà: visibile solo con la scelta multipla; "bassa" solo se il modulo ha più classi
     $("#campo-diff").hidden = $("input[name=risposta]:checked").value !== "scelta";
-    const piuClassi = new Set(pool.map(classe)).size > 1;
-    $('input[name=difficolta][value=bassa]').disabled = !piuClassi;
+    const piuOrdini = new Set(pool.map((s) => s.ordine)).size >= 4;   // servono 4 ordini diversi per le 4 opzioni
+    $('input[name=difficolta][value=bassa]').disabled = !piuOrdini;
     if ($('input[name=difficolta]:checked')?.disabled) $('input[name=difficolta][value=media]').checked = true;
     const spieg = {
       alta: L("Le alternative sono specie dello stesso genere o, se non bastano, della stessa famiglia.", "The options are species of the same genus or, if there aren't enough, of the same family."),
-      media: L("Le alternative sono specie a caso della stessa classe (uccelli con uccelli, mammiferi con mammiferi…).", "The options are random species of the same class (birds with birds, mammals with mammals…)."),
-      bassa: L("Le alternative sono specie a caso del modulo, di qualunque classe.", "The options are random species from the module, of any class."),
+      media: L("Le alternative sono della stessa classe (uccelli con uccelli, mammiferi con mammiferi…), ma ognuna di una famiglia diversa.", "The options are of the same class (birds with birds, mammals with mammals…), but each from a different family."),
+      bassa: L("Le alternative sono specie del modulo di qualunque classe, ognuna di un ordine diverso.", "The options are species from the module of any class, each from a different order."),
     };
     $("#info-diff").textContent = spieg[$("input[name=difficolta]:checked").value]
-      + (piuClassi ? "" : L(" (Bassa è disponibile solo nei moduli con più classi.)", " (Easy is only available in modules with more than one class.)"));
+      + (piuOrdini ? "" : L(" (Bassa è disponibile solo nei moduli con almeno 4 ordini.)", " (Easy is only available in modules with at least 4 orders.)"));
   };
   $("#modulo").onchange = () => { disegnaOrdini(); aggiorna(); };
   document.querySelectorAll("input[name=risposta], input[name=difficolta], input[name=tipo]").forEach((el) => (el.onchange = aggiorna));
@@ -445,9 +445,10 @@ function iniziaQuiz(opz, soloSpecie = null) {
   if (!candidati.length) { alert(L("Nessuna specie disponibile con queste impostazioni.", "No species available with these settings.")); return; }
 
   const n = opz.n === "tutte" || soloSpecie ? candidati.length : Math.min(+opz.n, candidati.length);
-  // campionamento pesato senza reinserimento (Efraimidis–Spirakis)
+  // campionamento pesato senza reinserimento (Efraimidis–Spirakis), bilanciato fra classi e ordini
+  const strati = pesiStratificati(candidati);
   const scelti = candidati
-    .map((s) => ({ s, k: Math.pow(Math.random(), 1 / (opz.adattivo ? peso(s.id) : 1)) }))
+    .map((s) => ({ s, k: Math.pow(Math.random(), 1 / (strati.get(s.id) * (opz.adattivo ? peso(s.id) : 1))) }))
     .sort((a, b) => b.k - a.k).slice(0, n).map((x) => x.s);
 
   const domande = mescola(scelti).map((s) => {
@@ -460,6 +461,20 @@ function iniziaQuiz(opz, soloSpecie = null) {
   mostraDomanda();
 }
 pagine.quiz = () => {};
+
+/* Pesi per un campione stratificato: senza, con «Tutte le specie» metà delle domande sarebbero uccelli e un quarto passeriformi.
+   Ogni classe riceve una quota proporzionale alla radice quadrata del suo numero di specie, e dentro la classe ogni ordine
+   lo stesso: le classi e gli ordini grandi compaiono ancora più spesso, ma molto meno di prima
+   (con tutte le specie: uccelli ~40% invece del 57%, passeriformi ~8% invece del 27%). */
+function pesiStratificati(lista) {
+  const chiaveOrd = (s) => classe(s) + "|" + (s.ordine || "?");
+  const nClasse = {}, nOrdine = {}, radOrdini = {};
+  for (const s of lista) { nClasse[classe(s)] = (nClasse[classe(s)] || 0) + 1; nOrdine[chiaveOrd(s)] = (nOrdine[chiaveOrd(s)] || 0) + 1; }
+  for (const [o, n] of Object.entries(nOrdine)) { const c = o.split("|")[0]; radOrdini[c] = (radOrdini[c] || 0) + Math.sqrt(n); }
+  const pesi = lista.map((s) => { const c = classe(s), no = nOrdine[chiaveOrd(s)]; return Math.sqrt(nClasse[c]) * Math.sqrt(no) / radOrdini[c] / no; });
+  const media = pesi.reduce((a, x) => a + x, 0) / pesi.length;   // (normalizzati a media 1: la scala non cambia il campione)
+  return new Map(lista.map((s, i) => [s.id, pesi[i] / media]));
+}
 
 /* sceglie foto/suono per una domanda, possibilmente diversi da quelli già mostrati */
 function nuovoMedia(s, tipo, prima) {
@@ -564,16 +579,22 @@ function opzioniPer(s) {
       [tutte, stessaClasse],
     ];
   } else if (diff === "media") {
-    livelli = [[nelModulo, stessaClasse], [tutte, stessaClasse]];
+    // stessa classe, ma ognuna delle 4 opzioni di una famiglia diversa
+    const famDiversa = (x, y) => (x.famiglia || x.id) !== (y.famiglia || y.id);
+    livelli = [[nelModulo, stessaClasse, famDiversa], [tutte, stessaClasse, famDiversa], [nelModulo, stessaClasse], [tutte, stessaClasse]];
   } else {
-    livelli = [[nelModulo, () => true]];
+    // qualunque classe, ma ognuna delle 4 opzioni di un ordine diverso
+    const ordDiverso = (x, y) => (x.ordine || x.id) !== (y.ordine || y.id);
+    livelli = [[nelModulo, () => true, ordDiverso]];
   }
   livelli.push([nelModulo, () => true], [tutte, () => true]);  // ultima risorsa
   const dis = [];
-  for (const [lista, simile] of livelli) {
+  for (const [lista, simile, distinta] of livelli) {
     for (const x of mescola(lista.filter(simile))) {
       if (dis.length >= 3) break;
-      if (!dis.includes(x)) dis.push(x);
+      if (dis.includes(x)) continue;
+      if (distinta && ![s, ...dis].every((y) => distinta(x, y))) continue;
+      dis.push(x);
     }
   }
   return mescola([s, ...dis]);
