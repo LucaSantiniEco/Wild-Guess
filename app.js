@@ -1079,7 +1079,9 @@ function crediti() {
   app.innerHTML = `
     <h1>${L("Crediti", "Credits")}</h1>
     <div class="card" style="margin:10px 0 16px">🪶 <strong>Wild Guess</strong> ${L("è stato ideato e realizzato da", "was conceived and created by")} <strong>Luca Santini</strong>
-      (<a href="https://ecaslab.com" target="_blank" rel="noopener">ecaslab.com</a>).</div>
+      (<a href="https://ecaslab.com" target="_blank" rel="noopener">ecaslab.com</a>).
+      <div class="piccolo muto" style="margin-top:6px">© 2026 Luca Santini — ${L("tutti i diritti riservati. Il codice dell'app e le illustrazioni non possono essere copiati, modificati o ridistribuiti senza autorizzazione. Foto e suoni restano dei rispettivi autori e sono usati secondo le licenze indicate qui sotto.",
+        "all rights reserved. The app's code and illustrations may not be copied, modified or redistributed without permission. Photos and sounds belong to their authors and are used under the licences listed below.")}</div></div>
     <p class="muto">${L(`Tutte le foto vengono da <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> e tutti i suoni da
       <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto</a>. Restano dei rispettivi autori e sono usati secondo le loro
       licenze Creative Commons, indicate qui sotto per ogni file. Le foto sono state solo ridimensionate e i suoni convertiti di formato, senza altre modifiche.
