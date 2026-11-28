@@ -326,7 +326,7 @@ function home() {
        "You can type the common or the scientific name; small typos are tolerated. If you don't know the species, type the genus (0.75 points), family (0.5), order (0.25) or class (0.1).")}</div></div>
       <div class="campo" id="campo-diff"><span class="etichetta">${L("Difficoltà della scelta multipla", "Multiple-choice difficulty")}</span>
         <div class="scelte">
-          ${pill("difficolta", "alta", L("🔥 Alta", "🔥 Hard"), imp.difficolta || "alta")}${pill("difficolta", "media", L("⚖️ Media", "⚖️ Medium"), imp.difficolta || "alta")}${pill("difficolta", "bassa", L("🌱 Bassa", "🌱 Easy"), imp.difficolta || "alta")}
+          ${pill("difficolta", "altissima", L("🔥🔥 Altissima", "🔥🔥 Very hard"), imp.difficolta || "alta")}${pill("difficolta", "alta", L("🔥 Alta", "🔥 Hard"), imp.difficolta || "alta")}${pill("difficolta", "media", L("⚖️ Media", "⚖️ Medium"), imp.difficolta || "alta")}${pill("difficolta", "bassa", L("🌱 Bassa", "🌱 Easy"), imp.difficolta || "alta")}
         </div><div class="muto piccolo" id="info-diff" style="margin-top:6px"></div></div>
       <div class="campo"><span class="etichetta">${L("Numero di domande", "Number of questions")}</span>
         <div class="scelte">${["10", "20", "40", "tutte"].map((n) => pill("n", n, n === "tutte" ? L("Tutte le specie", "All species") : n, imp.n)).join("")}</div></div>
@@ -400,7 +400,8 @@ function home() {
     $('input[name=difficolta][value=bassa]').disabled = !piuOrdini;
     if ($('input[name=difficolta]:checked')?.disabled) $('input[name=difficolta][value=media]').checked = true;
     const spieg = {
-      alta: L("Le alternative sono specie dello stesso genere o, se non bastano, della stessa famiglia.", "The options are species of the same genus or, if there aren't enough, of the same family."),
+      altissima: L("Le alternative sono specie dello stesso genere o, se non bastano, della stessa famiglia.", "The options are species of the same genus or, if there aren't enough, of the same family."),
+      alta: L("Le alternative sono specie della stessa famiglia, possibilmente di generi diversi.", "The options are species of the same family, if possible from different genera."),
       media: L("Le alternative sono della stessa classe (uccelli con uccelli, mammiferi con mammiferi…), ma ognuna di una famiglia diversa.", "The options are of the same class (birds with birds, mammals with mammals…), but each from a different family."),
       bassa: L("Le alternative sono specie del modulo di qualunque classe, ognuna di un ordine diverso.", "The options are species from the module of any class, each from a different order."),
     };
@@ -566,7 +567,9 @@ function opzioniPer(s) {
   const diff = Q.opz.difficolta || "alta";
   // livelli da cui pescare le alternative, in ordine: si passa al successivo solo se il precedente non basta
   let livelli;
-  if (diff === "alta") {
+  const stessaFam = (x) => s.famiglia && x.famiglia === s.famiglia;
+  const stessoOrd = (x) => s.ordine && x.ordine === s.ordine;
+  if (diff === "altissima") {
     // congeneri, poi confamiliari (anche fuori dal modulo); poi, solo se proprio mancano, stesso ordine e classe
     livelli = [
       [nelModulo, (x) => genere(s) && genere(x) === genere(s)],
@@ -577,6 +580,15 @@ function opzioniPer(s) {
       [tutte, (x) => s.ordine && x.ordine === s.ordine],
       [nelModulo, stessaClasse],
       [tutte, stessaClasse],
+    ];
+  } else if (diff === "alta") {
+    // stessa famiglia, ma se possibile ognuna delle 4 opzioni di un genere diverso; poi stesso ordine e classe
+    const genDiverso = (x, y) => genere(x) !== genere(y);
+    livelli = [
+      [nelModulo, stessaFam, genDiverso], [tutte, stessaFam, genDiverso],
+      [nelModulo, stessaFam], [tutte, stessaFam],
+      [nelModulo, stessoOrd], [tutte, stessoOrd],
+      [nelModulo, stessaClasse], [tutte, stessaClasse],
     ];
   } else if (diff === "media") {
     // stessa classe, ma ognuna delle 4 opzioni di una famiglia diversa
